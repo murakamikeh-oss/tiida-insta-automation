@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "period_start_jst": "2026-12-05T00:00:00+09:00",
+    "period_end_exclusive_jst": "2026-12-12T00:00:00+09:00",
+    "proposal_period": "2026-12-14/2026-12-20",
+    "public_dates_note": "競合はInstagram表示日ベース。12/05表示の1投稿は週開始日のため厳密JST帰属未確定。",
+    "all_competitor_week_totals": null
+  },
+  "account": "@tiida_saga",
+  "role": "自社担当",
+  "profile": {
+    "followers": 575,
+    "total_posts": 332,
+    "bio": "新築・リフォーム・リノベーションまで対応🔩\n佐賀のおうちを支えるパートナーです🔧\n📍佐賀市・みやき町・鳥栖市・基山町・神埼市・吉野ヶ里町 他\n👍 住まいづくりに役立つ情報発信中📣",
+    "source": {
+      "url": "https://www.instagram.com/tiida_saga/",
+      "method": "Instagram MCP get_account_info",
+      "retrieved_at": "2026-12-12T14:10:52Z",
+      "evidence_excerpt": "Username: @tiida_saga; Followers: 575; Posts: 332"
+    },
+    "name": "サンゴのぬり壁の家｜美ゅら家ulu"
+  },
+  "retrieved_at": "2026-12-12T14:11:12Z",
+  "coverage": {
+    "period": "2026-12-05 00:00以上〜2026-12-12 00:00未満 Asia/Tokyo（UTC 2026-12-04 15:00〜2026-12-11 15:00）",
+    "complete": true,
+    "confirmed_post_count": 3,
+    "weekly_post_count": 3,
+    "reason": "get_post_list limit 20は新しい順で、対象週投稿を3件、直前投稿は2026-12-04T10:00:10Z（JST 19:00）で週境界より前。1ページ内で境界が確定したため追加ページ不要。",
+    "prior_week": {
+      "period": "2026-11-28 00:00〜2026-12-05 00:00 Asia/Tokyo",
+      "complete": true,
+      "confirmed_post_count": 2,
+      "weekly_post_count": 2,
+      "reason": "当該ページで2026-12-01、12-04投稿を確認し、その前の投稿は2026-11-24。"
+    }
+  },
+  "posts": [
+    {
+      "url": "https://www.instagram.com/reel/DgmsqdjCrm9/",
+      "id": "17958961581335143",
+      "published_at": "2026-12-06T20:00:52+09:00",
+      "time_basis": "MCP投稿timestamp 2026-12-06T11:00:52+0000、JST換算",
+      "type": "Reel/video",
+      "theme": "住空間紹介（キャプション冒頭に明示的なテーマなし）",
+      "caption_excerpt": "🏠 Natural Home（ティーダ建築工房）…📩 お家づくりのご相談はDMorプロフィールリンクから♪ #NaturalHome #ティーダ建築工房 #佐賀工務店 #佐賀暮らし",
+      "caption_structure": {
+        "hook": "明確なフックなし。会社説明から開始",
+        "body": "会社・サービス紹介（新築、リフォーム、リノベーション、補助金・資金計画の無料相談）",
+        "cta": "DMまたはプロフィールリンクから相談"
+      },
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "likes": 1,
+      "comments": 0,
+      "views": 56,
+      "reach": 43,
+      "saves": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "profile_actions": null,
+      "follows": null,
+      "evidence_source": "https://www.instagram.com/reel/DgmsqdjCrm9/; Instagram MCP get_post_list/get_post_insights（2026-12-12取得）",
+      "evidence_excerpt": "投稿日 2026-12-06T11:00:52+0000; Insights reach 43, views 56, likes 1, comments 0, saved 0, shares 0",
+      "verification_status": "投稿日時・キャプション・InsightsをMCPで確認。映像未閲覧"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgrvVBggPjh/",
+      "id": "18256135621311285",
+      "published_at": "2026-12-08T19:00:13+09:00",
+      "time_basis": "MCP投稿timestamp 2026-12-08T10:00:13+0000、JST換算",
+      "type": "Carousel",
+      "theme": "洗面スペース",
+      "caption_excerpt": "洗面スペース✨ … 📩 お家づくりのご相談はDMorプロフィールリンクから♪ #NaturalHome #ティーダ建築工房 #佐賀工務店 #佐賀暮らし",
+      "caption_structure": {
+        "hook": "洗面スペース✨（テーマ見出し）",
+        "body": "会社・サービス紹介（新築、リフォーム、リノベーション、補助金・資金計画無料相談）",
+        "cta": "DMまたはプロフィールリンクから相談"
+      },
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "likes": 1,
+      "comments": 0,
+      "views": 86,
+      "reach": 29,
+      "saves": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "profile_actions": null,
+      "follows": null,
+      "evidence_source": "https://www.instagram.com/p/DgrvVBggPjh/; Instagram MCP get_post_list/get_post_insights（2026-12-12取得）",
+      "evidence_excerpt": "投稿日 2026-12-08T10:00:13+0000; Insights reach 29, views 86, likes 1, comments 0, saved 0, shares 0",
+      "verification_status": "投稿日時・キャプション・InsightsをMCPで確認。スライド未閲覧"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgzdtJjDYDD/",
+      "id": "18116879651259790",
+      "published_at": "2026-12-11T19:00:09+09:00",
+      "time_basis": "MCP投稿timestamp 2026-12-11T10:00:09+0000、JST換算",
+      "type": "Carousel",
+      "theme": "寝室",
+      "caption_excerpt": "安らぐ寝室✨ … 📩 お家づくりのご相談はDMorプロフィールリンクから♪ #NaturalHome #ティーダ建築工房 #佐賀工務店 #佐賀暮らし",
+      "caption_structure": {
+        "hook": "安らぐ寝室✨（テーマ見出し）",
+        "body": "会社・サービス紹介（新築、リフォーム、リノベーション、補助金・資金計画無料相談）",
+        "cta": "DMまたはプロフィールリンクから相談"
+      },
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "likes": 0,
+      "comments": 0,
+      "views": 73,
+      "reach": 24,
+      "saves": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "profile_actions": null,
+      "follows": null,
+      "evidence_source": "https://www.instagram.com/p/DgzdtJjDYDD/; Instagram MCP get_post_list/get_post_insights（2026-12-12取得）",
+      "evidence_excerpt": "投稿日 2026-12-11T10:00:09+0000; Insights reach 24, views 73, likes 0, comments 0, saved 0, shares 0",
+      "verification_status": "投稿日時・キャプション・InsightsをMCPで確認。スライド未閲覧"
+    }
+  ],
+  "prior_week_posts": [
+    {
+      "url": "https://www.instagram.com/p/DghcJJOjWvt/",
+      "id": "18120617873098658",
+      "published_at": "2026-12-04T19:00:10+09:00",
+      "time_basis": "MCP timestamp 2026-12-04T10:00:10+0000、JST換算",
+      "type": "Carousel",
+      "theme": "収納アイデア",
+      "caption_excerpt": "収納アイデア🌿 … DMまたはプロフィールリンクから相談。#NaturalHome #ティーダ建築工房 #佐賀工務店 #佐賀暮らし",
+      "caption_structure": {
+        "hook": "収納アイデア🌿（テーマ見出し）",
+        "body": "定型の会社・サービス紹介",
+        "cta": "DMまたはプロフィールリンクから相談"
+      },
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "likes": 1,
+      "comments": 0,
+      "views": 103,
+      "reach": 35,
+      "saves": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "profile_actions": null,
+      "follows": null,
+      "evidence_source": "https://www.instagram.com/p/DghcJJOjWvt/; Instagram MCP get_post_list/get_post_insights",
+      "evidence_excerpt": "投稿日 2026-12-04T10:00:10+0000; reach 35, views 103, likes 1, comments 0, saved 0, shares 0",
+      "verification_status": "投稿日時・投稿内容・InsightsをMCPで確認。スライド未閲覧"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgZtx2pETMl/",
+      "id": "18149045851595332",
+      "published_at": "2026-12-01T19:00:21+09:00",
+      "time_basis": "MCP timestamp 2026-12-01T10:00:21+0000、JST換算",
+      "type": "Carousel",
+      "theme": "リビング空間",
+      "caption_excerpt": "リビング空間🌿 … DMまたはプロフィールリンクから相談。#NaturalHome #ティーダ建築工房 #佐賀工務店 #佐賀暮らし",
+      "caption_structure": {
+        "hook": "リビング空間🌿（テーマ見出し）",
+        "body": "定型の会社・サービス紹介",
+        "cta": "DMまたはプロフィールリンクから相談"
+      },
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "likes": 5,
+      "comments": 0,
+      "views": 116,
+      "reach": 43,
+      "saves": 1,
+      "shares": 0,
+      "total_interactions": 6,
+      "profile_actions": null,
+      "follows": null,
+      "evidence_source": "https://www.instagram.com/p/DgZtx2pETMl/; Instagram MCP get_post_list/get_post_insights",
+      "evidence_excerpt": "投稿日 2026-12-01T10:00:21+0000; reach 43, views 116, likes 5, comments 0, saved 1, shares 0",
+      "verification_status": "投稿日時・投稿内容・InsightsをMCPで確認。スライド未閲覧"
+    }
+  ],
+  "findings": [],
+  "sources": [
+    {
+      "url": "https://www.instagram.com/tiida_saga/",
+      "method": "MCP get_account_info",
+      "retrieved_at": "2026-12-12T14:10:52Z",
+      "excerpt": "Username @tiida_saga; Followers 575; Posts 332; bio returned"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgzdtJjDYDD/",
+      "method": "MCP get_post_list",
+      "retrieved_at": "2026-12-12T14:10:54Z",
+      "excerpt": "timestamp 2026-12-11T10:00:09+0000"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgrvVBggPjh/",
+      "method": "MCP get_post_list",
+      "retrieved_at": "2026-12-12T14:10:54Z",
+      "excerpt": "timestamp 2026-12-08T10:00:13+0000"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgmsqdjCrm9/",
+      "method": "MCP get_post_list",
+      "retrieved_at": "2026-12-12T14:10:54Z",
+      "excerpt": "timestamp 2026-12-06T11:00:52+0000"
+    },
+    {
+      "url": "https://www.instagram.com/p/DghcJJOjWvt/",
+      "method": "MCP get_post_list",
+      "retrieved_at": "2026-12-12T14:10:54Z",
+      "excerpt": "timestamp 2026-12-04T10:00:10+0000"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgZtx2pETMl/",
+      "method": "MCP get_post_list",
+      "retrieved_at": "2026-12-12T14:10:54Z",
+      "excerpt": "timestamp 2026-12-01T10:00:21+0000"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgmsqdjCrm9/",
+      "method": "MCP get_post_insights",
+      "retrieved_at": "2026-12-12T14:11:03Z",
+      "excerpt": "shares 0; comments 0; likes 1; saved 0; reach 43; views 56"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgrvVBggPjh/",
+      "method": "MCP get_post_insights",
+      "retrieved_at": "2026-12-12T14:11:06Z",
+      "excerpt": "shares 0; comments 0; likes 1; saved 0; reach 29; views 86"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgzdtJjDYDD/",
+      "method": "MCP get_post_insights",
+      "retrieved_at": "2026-12-12T14:11:07Z",
+      "excerpt": "shares 0; comments 0; likes 0; saved 0; reach 24; views 73"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgZtx2pETMl/",
+      "method": "MCP get_post_insights",
+      "retrieved_at": "2026-12-12T14:11:10Z",
+      "excerpt": "shares 0; comments 0; likes 5; saved 1; reach 43; views 116"
+    },
+    {
+      "url": "https://www.instagram.com/p/DghcJJOjWvt/",
+      "method": "MCP get_post_insights",
+      "retrieved_at": "2026-12-12T14:11:12Z",
+      "excerpt": "shares 0; comments 0; likes 1; saved 0; reach 35; views 103"
+    }
+  ],
+  "gaps": [
+    "Insightsは取得時点の投稿日コホート累計。週内発生数ではない。",
+    "投稿別リーチ合算は週次ユニーク人数ではない。",
+    "動画・スライド未実見。プロフィールアクション・フォロー・ストーリーズ実績・DM・フォロワー活動時間帯は未取得。"
+  ]
+}
