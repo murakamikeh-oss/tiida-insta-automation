@@ -1,0 +1,1033 @@
+{
+  "metadata": {
+    "period_start_jst": "2026-12-05T00:00:00+09:00",
+    "period_end_exclusive_jst": "2026-12-12T00:00:00+09:00",
+    "proposal_period": "2026-12-14/2026-12-20",
+    "public_dates_note": "競合はInstagram表示日ベース。12/05表示の1投稿は週開始日のため厳密JST帰属未確定。",
+    "all_competitor_week_totals": null
+  },
+  "accounts": [
+    {
+      "account": "@kicocochi_kobo",
+      "role": "競合",
+      "profile": {
+        "followers": 3032,
+        "total_posts": null,
+        "bio": "株式会社 木ここち建築工房 【八女市星野村の工務店】。創業明治45年｜114年の歴史と技術／八女の地域材×高性能な家づくり／「心に宿る心地よい暮らし」",
+        "source": {
+          "url": "https://www.instagram.com/kicocochi_kobo/?hl=en",
+          "retrieved_at": "2026-12-12T14:11:06Z",
+          "evidence_excerpt": "3,032 followers; 株式会社 木ここち建築工房 【八女市星野村の工務店】; 創業明治45年｜114年の歴史と技術"
+        }
+      },
+      "retrieved_at": "2026-12-12T14:11:18Z",
+      "coverage": {
+        "period": "2026-12-05T00:00:00+09:00以上〜2026-12-12T00:00:00+09:00未満（UTC 2026-12-04T15:00:00Z〜2026-12-11T15:00:00Z）",
+        "complete": false,
+        "verified_post_count": 1,
+        "weekly_post_count": null,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。",
+        "confirmed_post_count": 1
+      },
+      "posts": [
+        {
+          "url": "https://www.instagram.com/p/DguFhK9Gpzl/",
+          "id": "DguFhK9Gpzl",
+          "published_at": "2026-12-08",
+          "time_basis": "InstagramページにDecember 08, 2026と表示。日付のみ、時刻とタイムゾーン未確認。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "小さな住まいの工夫、造作キッチン・箱階段・床材の使い分け、八女杉、里山ながや",
+          "caption_excerpt": "小さな住まいに、豊かな工夫。八女杉でつくられた造作キッチンに、収納を兼ねた箱階段。１階は土間、２階は無垢の杉板。…【八女市上陽町】里山ながや・星野川",
+          "caption_structure": {
+            "hook": "小さな住まいに、豊かな工夫。",
+            "explanation": "造作キッチン、箱階段、床材、限られた空間の工夫、八女杉を説明。",
+            "cta": null
+          },
+          "hashtags": [
+            "#木ここち建築工房",
+            "#八女市星野村の工務店",
+            "#里山ながや",
+            "#里山暮らし"
+          ],
+          "likes": 37,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/p/DguFhK9Gpzl/",
+          "evidence_excerpt": "Photo by … on December 08, 2026. May be an image of indoors and text.／キャプション冒頭「小さな住まいに、豊かな工夫。」／「## No comments yet.」／反応欄に37表示",
+          "verification_status": "投稿日・本文・ページ上の公開反応表示をInstagram一次ページで確認。日付は表示日ベース。Likesの数値はページ反応表示の37。コメントはNo comments yet表示。画像内容の詳細は実見確認せず、キャプション情報のみ抽出。"
+        }
+      ],
+      "prior_week_posts": [],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/kicocochi_kobo/?hl=en",
+          "retrieved_at": "2026-12-12T14:11:06Z",
+          "use": "プロフィールのフォロワー数・bio・投稿一覧と日付表示"
+        },
+        {
+          "url": "https://www.instagram.com/p/DguFhK9Gpzl/",
+          "retrieved_at": "2026-12-12T14:11:18Z",
+          "use": "対象週投稿の表示日、キャプション、ハッシュタグ、公開反応表示"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。"
+      ]
+    },
+    {
+      "account": "@placehome",
+      "role": "競合",
+      "profile": {
+        "followers": 3453,
+        "total_posts": null,
+        "bio": "佐賀・福岡で新築のお家を建てるなら体験館PLUSへ / 佐賀 / 福岡 / 東京 / インテリアコーディネーター在籍 / 提案型リフォーム・リノベ",
+        "source": {
+          "url": "https://www.instagram.com/placehome/",
+          "retrieved_at": "2026-12-12T14:11:20Z",
+          "evidence_excerpt": "3,453 followers; 143 following; 佐賀・福岡で新築のお家を建てるなら体験館PLUSへ / 佐賀 / 福岡 / 東京 / インテリアコーディネーター在籍"
+        }
+      },
+      "retrieved_at": "2026-12-12T14:11:30Z",
+      "coverage": {
+        "period": "2026-12-05 00:00以上〜2026-12-12 00:00未満 Asia/Tokyo（表示日の範囲で照合）",
+        "complete": false,
+        "weekly_post_count": null,
+        "confirmed_post_count": 4,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。"
+      },
+      "posts": [
+        {
+          "url": "https://www.instagram.com/placehome/p/Dgj6E8YEovW/",
+          "id": "Dgj6E8YEovW",
+          "published_at": "2026-12-05",
+          "time_basis": "Instagram個別ページのDecember 05, 2026表示。時刻・タイムゾーン未確認。週開始日のため厳密なJST帰属未確定。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "キッチンの下り天井による空間の分け方",
+          "caption_excerpt": "キッチンは、天井でここまで変わる！ 天井に、木の温もりと奥行きを。つながりながら、ゆるやかに分ける。壁をつくらず、空間を分ける。",
+          "caption_structure": {
+            "hook": "キッチンは、天井でここまで変わる！",
+            "explanation": "天井の温もり・奥行きと、壁を作らず空間を分ける3つの価値を列挙。会社紹介・12/5-6見学会予定が続く。",
+            "cta": "家づくりをプレースホームへ、他の投稿は @placehome へ"
+          },
+          "hashtags": [
+            "#佐賀注文住宅",
+            "#佐賀家づくり",
+            "#間接照明",
+            "#下り天井",
+            "#キッチン"
+          ],
+          "likes": 15,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/placehome/p/Dgj6E8YEovW/",
+          "evidence_excerpt": "Photo ... on December 05, 2026; キッチンは、天井でここまで変わる！; No comments yet.; 15",
+          "verification_status": "個別一次ページで表示日・本文・タグ・公開反応確認。画像本体未実見。",
+          "retrieved_at": "2026-12-12T14:12:42Z"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgpWnbYE337/",
+          "id": "DgpWnbYE337",
+          "published_at": "2026-12-07",
+          "time_basis": "個別投稿ページに「Photo ... on December 07, 2026」と表示。時刻・タイムゾーン未確認",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "オーナー限定クリスマスイベント・ワークショップ告知",
+          "caption_excerpt": "12/13(土)🎄オーナー様限定イベント開催🗝️イベント詳細は、オーナー様専用公式ラインのメニューボタンから。ワークショップご予約たくさんありがとうございます。",
+          "caption_structure": {
+            "hook": "12/13(土)オーナー様限定イベント開催",
+            "explanation": "ワークショップ予約状況と出店者紹介、会社特徴・今後のイベント日程",
+            "cta": "イベント詳細はオーナー様専用公式LINEのメニューボタンから。未予約は早めに"
+          },
+          "hashtags": [
+            "#佐賀注文住宅",
+            "#佐賀イベント",
+            "#オーナーズ会",
+            "#佐賀マルシェ",
+            "#プレースホーム"
+          ],
+          "likes": 21,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/p/DgpWnbYE337/",
+          "evidence_excerpt": "Photo ... on December 07, 2026. ... 12/13(土)🎄オーナー様限定イベント開催 ... No comments yet. 21",
+          "verification_status": "個別ページの本文・表示反応・日付確認済み。画像自体は未閲覧"
+        },
+        {
+          "url": "https://www.instagram.com/placehome/p/DgrkfMZEgKW/",
+          "id": "DgrkfMZEgKW",
+          "published_at": "2026-12-08",
+          "time_basis": "個別投稿ページに「Photo ... on December 08, 2026」と表示。時刻・タイムゾーン未確認",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "モダンテイストの二世帯住宅施工例",
+          "caption_excerpt": "モダンテイストの2世帯住宅長期優良住宅【平屋】。外観写真は一部画像加工を行なっております。",
+          "caption_structure": {
+            "hook": "モダンテイストの2世帯住宅 長期優良住宅【平屋】",
+            "explanation": "外観写真の一部加工を注記し、会社の家づくり特徴とイベント予定を列挙",
+            "cta": "佐賀・福岡でこだわりの家づくりはプレースホームへ"
+          },
+          "hashtags": [
+            "#佐賀注文住宅",
+            "#佐賀家づくり",
+            "#間接照明",
+            "#下り天井",
+            "#二世帯"
+          ],
+          "likes": 10,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/placehome/p/DgrkfMZEgKW/",
+          "evidence_excerpt": "Photo ... on December 08, 2026. ... モダンテイストの2世帯住宅長期優良住宅【平屋】 ... No comments yet. 10",
+          "verification_status": "個別ページの本文・表示反応・日付確認済み。画像自体は未閲覧"
+        },
+        {
+          "url": "https://www.instagram.com/placehome/p/DgzWFs_ko_g/",
+          "id": "DgzWFs_ko_g",
+          "published_at": "2026-12-11",
+          "time_basis": "個別投稿ページに「Photo ... on December 11, 2026」と表示。時刻・タイムゾーン未確認",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "色漆喰の選択肢・素材訴求",
+          "caption_excerpt": "白壁だけじゃない。色漆喰という選択肢。白の漆喰に色を混ぜて自分好みの色にカスタム！クロスとは違う質感で上品な壁へ。",
+          "caption_structure": {
+            "hook": "白壁だけじゃない。色漆喰という選択肢。",
+            "explanation": "白漆喰に色を混ぜて好みの色にカスタムでき、クロスと異なる質感と説明",
+            "cta": "佐賀・福岡でこだわりの家づくりはプレースホームへ"
+          },
+          "hashtags": [
+            "#佐賀注文住宅",
+            "#佐賀家づくり",
+            "#塗り壁",
+            "#木目天井",
+            "#色漆喰"
+          ],
+          "likes": 14,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/placehome/p/DgzWFs_ko_g/",
+          "evidence_excerpt": "Photo ... on December 11, 2026. ... 白壁だけじゃない。色漆喰という選択肢。 ... No comments yet. 14",
+          "verification_status": "個別ページの本文・表示反応・日付確認済み。画像自体は未閲覧"
+        }
+      ],
+      "prior_week_posts": [
+        {
+          "url": "https://www.instagram.com/placehome/p/DgR3xQiE34a/",
+          "id": "DgR3xQiE34a",
+          "published_at": "2026-11-28",
+          "time_basis": "Instagramプロフィールに「November 28, 2026」と表示。時刻・TZ未確認",
+          "verification_status": "プロフィールカードで投稿日・URLのみ確認。本文・数値未取得"
+        }
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/placehome/",
+          "retrieved_at": "2026-12-12T14:11:20Z",
+          "evidence_excerpt": "3,453 followers; 143 following; Bio ... 投稿カードにDec 05とNov 28等の日付・URL"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgpWnbYE337/",
+          "retrieved_at": "2026-12-12T14:11:20Z",
+          "evidence_excerpt": "December 07, 2026; イベント告知本文; No comments yet; 21"
+        },
+        {
+          "url": "https://www.instagram.com/placehome/p/DgrkfMZEgKW/",
+          "retrieved_at": "2026-12-12T14:11:30Z",
+          "evidence_excerpt": "December 08, 2026; 二世帯住宅本文; No comments yet; 10"
+        },
+        {
+          "url": "https://www.instagram.com/placehome/p/DgzWFs_ko_g/",
+          "retrieved_at": "2026-12-12T14:11:30Z",
+          "evidence_excerpt": "December 11, 2026; 色漆喰本文; No comments yet; 14"
+        },
+        {
+          "url": "https://www.instagram.com/placehome/p/Dgj6E8YEovW/",
+          "retrieved_at": "2026-12-12T14:12:42Z",
+          "evidence_excerpt": "Photo ... on December 05, 2026; キッチンは、天井でここまで変わる！; No comments yet.; 15",
+          "method": "親担当の追加個別ページfetch"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。"
+      ]
+    },
+    {
+      "account": "@eda_kensetsu",
+      "role": "競合",
+      "profile": {
+        "followers": 1440,
+        "total_posts": null,
+        "bio": "鳥栖市の工務店｜創業60年 常駐の大工が建てる、自然素材の木の家 まずは気軽に、見に来てください ワークショップ・見学会 @木と光の家 その先のご相談もDMからどうぞ",
+        "followers_source": {
+          "value": 1440,
+          "retrieved_at": "2026-12-12T14:10:59Z",
+          "source": "https://www.instagram.com/eda_kensetsu/"
+        },
+        "bio_source": {
+          "value": "鳥栖市の工務店｜創業60年 常駐の大工が建てる、自然素材の木の家 まずは気軽に、見に来てください ワークショップ・見学会 @木と光の家 その先のご相談もDMからどうぞ",
+          "retrieved_at": "2026-12-12T14:10:59Z",
+          "source": "https://www.instagram.com/eda_kensetsu/"
+        }
+      },
+      "retrieved_at": "2026-12-12T14:11:30Z",
+      "coverage": {
+        "period": "2026-12-05T00:00:00+09:00/2026-12-12T00:00:00+09:00",
+        "complete": false,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。",
+        "verified_post_count": 2,
+        "weekly_post_count": null,
+        "confirmed_post_count": 2
+      },
+      "posts": [
+        {
+          "url": "https://www.instagram.com/reel/Dgt1GDJyo_v/",
+          "id": "Dgt1GDJyo_v",
+          "published_at": "2026-12-08",
+          "time_basis": "Instagram個別ページの表示日;時刻とタイムゾーン未確認",
+          "type": "Reel（キャプション上の表現。映像未閲覧）",
+          "theme": "木と光の家でのクリスマスリース作りイベント報告",
+          "caption_excerpt": "🎄 クリスマスリースづくり。先日、木と光の家で開催。参加者への感謝と、季節イベントの予告。",
+          "caption_structure": {
+            "hook": "🎄 クリスマスリースづくり",
+            "explanation": "開催報告、布や色の組み合わせの多様さ、参加者への感謝と家時間への言葉",
+            "cta": "季節に合わせたイベントを楽しみにしていてください"
+          },
+          "hashtags": [
+            "#江田建設",
+            "#木と光の家",
+            "#クリスマスリース",
+            "#リース作り",
+            "#鳥栖イベント"
+          ],
+          "likes": 38,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/reel/Dgt1GDJyo_v/",
+          "evidence_excerpt": "Video ... on December 08, 2026;本文「先日、木と光の家でクリスマスリースづくりを開催しました」;「No comments yet.」;38",
+          "verification_status": "個別一次ページで日付・キャプション・表示いいね数を確認。時刻/タイムゾーン未確認、映像未閲覧"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgzQOg6ygNk/",
+          "id": "DgzQOg6ygNk",
+          "published_at": "2026-12-11",
+          "time_basis": "Instagram個別ページの表示日;時刻とタイムゾーン未確認",
+          "type": "Reel（キャプション上の表現。映像未閲覧）",
+          "theme": "地鎮祭と家づくりの期待、会社大工による施工・顔が見える安心感",
+          "caption_excerpt": "＼地鎮祭を行いました🌿／ 青空の下で工事の無事とご家族の幸せを願い、新しい暮らしの始まりを伝える。最後に家づくりでわくわくする瞬間を質問。",
+          "caption_structure": {
+            "hook": "＼地鎮祭を行いました🌿／",
+            "explanation": "地鎮祭・これからの暮らしを想像する時間・会社の大工が施工し建築後も付き合うことを説明",
+            "cta": "みなさんは、家づくりで一番わくわくする瞬間っていつだと思いますか？"
+          },
+          "hashtags": [
+            "#鳥栖の工務店",
+            "#佐賀の家づくり",
+            "#地鎮祭",
+            "#大工",
+            "#木の家"
+          ],
+          "likes": 28,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/reel/DgzQOg6ygNk/",
+          "evidence_excerpt": "Video ... on December 11, 2026;本文「江田建設の家は、会社の大工が建てています」;「みなさんは、家づくりで一番わくわくする瞬間っていつだと思いますか？」;「No comments yet.」;28",
+          "verification_status": "個別一次ページで日付・キャプション・表示いいね数を確認。時刻/タイムゾーン未確認、映像未閲覧"
+        }
+      ],
+      "prior_week_posts": [
+        {
+          "url": "https://www.instagram.com/reel/Dgha66LSY6z/",
+          "id": "Dgha66LSY6z",
+          "published_at": "2026-12-04",
+          "time_basis": "Instagramプロフィール表示日;時刻とタイムゾーン未確認",
+          "evidence_source": "https://www.instagram.com/eda_kensetsu/",
+          "evidence_excerpt": "Video ... on December 04, 2026. May be an image of indoors and text.",
+          "verification_status": "プロフィールの投稿一覧に表示。個別ページ未確認。対象週外（前週比較期間内）"
+        }
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/eda_kensetsu/",
+          "retrieved_at": "2026-12-12T14:10:59Z",
+          "evidence": "プロフィール表示: 1,440 followers、自己紹介、12月4日投稿リンク"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dgt1GDJyo_v/",
+          "retrieved_at": "2026-12-12T14:11:29Z",
+          "evidence": "12/08投稿の個別本文・表示日・いいね・コメント"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgzQOg6ygNk/",
+          "retrieved_at": "2026-12-12T14:11:30Z",
+          "evidence": "12/11投稿の個別本文・表示日・いいね・コメント"
+        },
+        {
+          "url": "https://www.instagram.com/eda_kensetsu/",
+          "retrieved_at": "2026-12-12T14:11:16Z",
+          "evidence": "独立ブラウザはInstagramログイン画面へ遷移"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。"
+      ]
+    },
+    {
+      "account": "@irodori8223",
+      "role": "競合",
+      "profile": {
+        "followers": null,
+        "total_posts": null,
+        "bio": null,
+        "source": "https://www.instagram.com/irodori8223/ — 2026-12-12 14:11 UTCにブラウザで確認したがログイン画面へ遷移し取得不能。"
+      },
+      "retrieved_at": "2026-12-12T14:11:34Z",
+      "coverage": {
+        "period": "2026-12-05 00:00以上〜2026-12-12 00:00未満 Asia/Tokyo（UTC 2026-12-04 15:00〜2026-12-11 15:00）",
+        "complete": false,
+        "weekly_post_count": null,
+        "confirmed_count": 2,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。",
+        "confirmed_post_count": 2
+      },
+      "posts": [
+        {
+          "url": "https://www.instagram.com/irodori8223/p/DgwzzvCkv7L/",
+          "id": "DgwzzvCkv7L",
+          "published_at": "2026-12-10",
+          "time_basis": "投稿ページの『Photo ... on December 10, 2026』『2 days ago』表示、取得2026-12-12 UTC。絶対時刻・TZは不明。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "久留米市の平屋新築現場、浦田庭園設計事務所との協業による庭づくり",
+          "caption_excerpt": "久留米市の平屋新築工事現場。今回のお庭は久々に浦田庭園設計事務所さんによる設計施工で、当社も作業には参加し協業でのお庭づくりが始まりました。…豊かな暮らしには欠かせないお庭…",
+          "caption_structure": {
+            "hook": "久留米市の平屋新築工事現場",
+            "explanation": "庭の設計・施工を浦田庭園設計事務所と協業し、住宅密集地での庭づくりを紹介",
+            "cta": null
+          },
+          "hashtags": [
+            "#久留米市注文住宅",
+            "#外構工事",
+            "#造園工事",
+            "#庭のある暮らし",
+            "#浦田庭園設計事務所"
+          ],
+          "likes": 29,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/irodori8223/p/DgwzzvCkv7L/",
+          "evidence_excerpt": "Photo by 彩 irodori｜暮らしを彩る家づくり on December 10, 2026. / 本文に『久留米市の平屋新築工事現場』『…協業でのお庭づくりが始まりました』;『No comments yet』; 29",
+          "verification_status": "個別ページで本文、表示日、likes数・コメント状況を確認。写真実物は未閲覧。"
+        },
+        {
+          "url": "https://www.instagram.com/irodori8223/p/DguUcLBkiRv/",
+          "id": "DguUcLBkiRv",
+          "published_at": "2026-12-09",
+          "time_basis": "Instagram個別ページのDecember 09, 2026表示。時刻・タイムゾーン未確認。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "ロフトの居室化リフォーム、目隠し・収納・エアコン電源の課題",
+          "caption_excerpt": "他社さんの建物のリフォーム工事。オープン過ぎるという悩みから入口の壁や本棚で目隠しを作り、ロフト一部にクローゼット。いちばん悩ましかった工事はエアコンの電源確保。",
+          "caption_structure": {
+            "hook": "他社さんの建物のリフォーム工事",
+            "explanation": "顧客のプライバシーの悩み→壁・本棚・収納の対応→エアコン電源・配線の施工制約→職人技と満足という事業者の説明。",
+            "cta": null
+          },
+          "hashtags": [
+            "#リフォーム",
+            "#リフォーム工事",
+            "#部分リノベーション",
+            "#工務店",
+            "#工務店探し"
+          ],
+          "likes": 18,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/irodori8223/p/DguUcLBkiRv/",
+          "evidence_excerpt": "Photo ... on December 09, 2026; エアコンの電源確保; No comments yet.; 18",
+          "verification_status": "個別一次ページで表示日・本文・タグ・公開反応確認。住宅性能や顧客満足は投稿者の説明であり独立確認なし。画像本体未実見。",
+          "retrieved_at": "2026-12-12T14:12:43Z"
+        }
+      ],
+      "prior_week_posts": [
+        {
+          "url": "https://www.instagram.com/irodori8223/p/DghW4AYkty2/",
+          "id": "DghW4AYkty2",
+          "published_at": "2026-12-04 (表示日; 時刻・タイムゾーン未確認)",
+          "time_basis": "関連投稿欄表示日。",
+          "evidence_source": "https://www.instagram.com/irodori8223/p/DgwzzvCkv7L/",
+          "evidence_excerpt": "Photo ... on December 04, 2026",
+          "verification_status": "日付とURLのみ。個別本文未確認。"
+        },
+        {
+          "url": "https://www.instagram.com/irodori8223/p/DgZqEJ1krVO/",
+          "id": "DgZqEJ1krVO",
+          "published_at": "2026-12-01 (表示日; 時刻・タイムゾーン未確認)",
+          "time_basis": "関連投稿欄表示日。",
+          "evidence_source": "https://www.instagram.com/irodori8223/p/DgwzzvCkv7L/",
+          "evidence_excerpt": "Photo ... on December 01, 2026",
+          "verification_status": "日付とURLのみ。個別本文未確認。"
+        }
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/irodori8223/p/DgwzzvCkv7L/",
+          "type": "Instagram個別投稿（一次情報）",
+          "retrieved_at": "2026-12-12T14:11:34Z"
+        },
+        {
+          "url": "https://www.instagram.com/irodori8223/",
+          "type": "Instagramプロフィール（ログイン画面に遷移）",
+          "retrieved_at": "2026-12-12T14:11:20Z"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeRQDGgE3ja/",
+          "type": "Instagram個別投稿（関連投稿欄で対象アカウントの近況日付を確認）",
+          "retrieved_at": "2026-12-12T14:11:10Z"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfwTe7KmLjK/",
+          "type": "Instagram個別投稿（誤対象 chubu_jc と判明、除外）",
+          "retrieved_at": "2026-12-12T14:11:10Z"
+        },
+        {
+          "url": "https://www.instagram.com/p/DVdQ-AZknJ7/",
+          "type": "Instagram個別投稿（対象アカウントだが2026-03-04のため対象期間外）",
+          "retrieved_at": "2026-12-12T14:11:10Z"
+        },
+        {
+          "url": "https://www.instagram.com/irodori8223/p/DguUcLBkiRv/",
+          "retrieved_at": "2026-12-12T14:12:43Z",
+          "evidence_excerpt": "Photo ... on December 09, 2026; エアコンの電源確保; No comments yet.; 18",
+          "method": "親担当の追加個別ページfetch"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。"
+      ]
+    },
+    {
+      "account": "@torikaihome",
+      "role": "競合",
+      "profile": {
+        "followers": 2345,
+        "total_posts": null,
+        "bio": "「つくりたいのは、家づくりの先にある幸せ」 . 朝の光、木の香り、家族の気配 何気ない日常が、心地よく続いていく住まいを ...",
+        "source": {
+          "url": "https://www.instagram.com/torikaihome/",
+          "retrieved_at": "2026-12-12T14:11:05Z",
+          "evidence_excerpt": "## torikaihome; 2,345 followers; bio「つくりたいのは、家づくりの先にある幸せ」"
+        }
+      },
+      "retrieved_at": "2026-12-12T14:11:24Z",
+      "coverage": {
+        "period": "2026-12-05 00:00以上〜2026-12-12 00:00未満 Asia/Tokyo（UTC 2026-12-04 15:00〜2026-12-11 15:00）",
+        "complete": false,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。",
+        "confirmed_post_count": 3,
+        "weekly_post_count": null
+      },
+      "posts": [
+        {
+          "url": "https://www.instagram.com/p/DgwI3i0GL78/",
+          "id": "DgwI3i0GL78",
+          "published_at": "2026-12-09",
+          "time_basis": "投稿ページ上に「December 09, 2026」と表示。時刻・タイムゾーン未確認。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "キッチン・リビング・ダイニングの連続性、家族の気配が伝わるLDK、モデルハウス見学案内",
+          "caption_excerpt": "夕飯の支度をする時間も、ソファでひと息つく時間も。同じ空間のなかで、それぞれの時間がゆるやかに流れます。…皆さまのご来場を心よりお待ちしております",
+          "caption_structure": {
+            "hook": "夕飯の支度をする時間も、ソファでひと息つく時間も。",
+            "explanation": "キッチンからリビング、ダイニングへの視線の抜け、窓の光と木床、家族の気配を伝えるLDK設計を説明。",
+            "cta": "プロフィールリンクまたは公式HPイベントページへ誘導し、見学・問い合わせを案内。"
+          },
+          "hashtags": [
+            "#トリカイホーム",
+            "#基山モデルハウス",
+            "#佐賀注文住宅",
+            "#LDKのある暮らし",
+            "#家族の時間"
+          ],
+          "likes": 14,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/p/DgwI3i0GL78/",
+          "evidence_excerpt": "Photo by … on December 09, 2026. …夕飯の支度をする時間も…; No comments yet.; 14",
+          "verification_status": "verified_page"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgzCgLhxi0d/",
+          "id": "DgzCgLhxi0d",
+          "published_at": "2026-12-10",
+          "time_basis": "Instagram個別ページのDecember 10, 2026表示。時刻・タイムゾーン未確認。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "年末年始休業と問い合わせ対応の告知",
+          "caption_excerpt": "年末年始の休業について。12月29日（火）～1月4日（月）。休業期間中のお問い合わせは1月5日（火）以降、順次対応。",
+          "caption_structure": {
+            "hook": "年末年始の休業について",
+            "explanation": "休業期間と返信再開日を明示。",
+            "cta": "プロフィールのイベントページ、資料請求・相談、電話またはDM"
+          },
+          "hashtags": [],
+          "likes": 12,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/p/DgzCgLhxi0d/",
+          "evidence_excerpt": "Photo ... on December 10, 2026; 年末年始の休業について; No comments yet.; 12",
+          "verification_status": "個別一次ページで表示日・本文・公開反応確認。本文にハッシュタグなし。画像本体未実見。",
+          "retrieved_at": "2026-12-12T14:12:42Z"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg1ScatGEsE/",
+          "id": "Dg1ScatGEsE",
+          "published_at": "2026-12-11",
+          "time_basis": "投稿ページ上に「December 11, 2026」と表示。時刻・タイムゾーン未確認。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "造作カウンターのコンパクトなワークスペース、モデルハウス見学案内",
+          "caption_excerpt": "調べものをしたいときや、少しだけパソコンを開きたいとき。静かに集中できる場所があると、気持ちの切り替えがしやすくなります。…皆さまのご来場を心よりお待ちしております",
+          "caption_structure": {
+            "hook": "調べものをしたいときや、少しだけパソコンを開きたいとき。",
+            "explanation": "正面に小窓、木のカウンターを備えたコンパクトな作業空間と、家事・仕事の合間に自分のペースに戻れる価値を説明。",
+            "cta": "プロフィールリンクまたは公式HPイベントページへ誘導し、見学・問い合わせを案内。"
+          },
+          "hashtags": [
+            "#トリカイホーム",
+            "#基山モデルハウス",
+            "#佐賀注文住宅",
+            "#ワークスペース",
+            "#造作カウンターデスク"
+          ],
+          "likes": 4,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/p/Dg1ScatGEsE/",
+          "evidence_excerpt": "Photo by … on December 11, 2026. …調べものをしたいときや…; No comments yet.; 4",
+          "verification_status": "verified_page"
+        }
+      ],
+      "prior_week_posts": [
+        {
+          "url": "https://www.instagram.com/p/DgO4TbCmJ5w/",
+          "id": "DgO4TbCmJ5w",
+          "published_at": "2026-11-30",
+          "time_basis": "プロフィール一覧にNovember 30, 2026と表示。時刻・タイムゾーン未確認。",
+          "type": "photo",
+          "theme": null,
+          "caption_excerpt": null,
+          "caption_structure": null,
+          "hashtags": null,
+          "likes": null,
+          "comments": null,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/torikaihome/",
+          "evidence_excerpt": "More posts from torikaihome: Photo … on November 30, 2026.",
+          "verification_status": "date_only"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgOxcxwmH3y/",
+          "id": "DgOxcxwmH3y",
+          "published_at": "2026-11-28",
+          "time_basis": "プロフィール一覧にNovember 28, 2026と表示。週境界時刻不明のため期間帰属未確定。",
+          "type": "photo",
+          "theme": null,
+          "caption_excerpt": null,
+          "caption_structure": null,
+          "hashtags": null,
+          "likes": null,
+          "comments": null,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/torikaihome/",
+          "evidence_excerpt": "More posts from torikaihome: Photo … on November 28, 2026.",
+          "verification_status": "date_only_boundary_unconfirmed"
+        }
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/torikaihome/",
+          "retrieved_at": "2026-12-12T14:11:05Z",
+          "type": "一次情報・プロフィールおよび投稿一覧"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgwI3i0GL78/",
+          "retrieved_at": "2026-12-12T14:11:11Z",
+          "type": "一次情報・個別投稿"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg1ScatGEsE/",
+          "retrieved_at": "2026-12-12T14:11:24Z",
+          "type": "一次情報・個別投稿"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgcILzSz5SZ/",
+          "retrieved_at": "2026-12-12T14:11:11Z",
+          "type": "一次情報・11/30〜12/1前後と表示されたリール（対象週外、探索時に確認）"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgzCgLhxi0d/",
+          "retrieved_at": "2026-12-12T14:12:42Z",
+          "evidence_excerpt": "Photo ... on December 10, 2026; 年末年始の休業について; No comments yet.; 12",
+          "method": "親担当の追加個別ページfetch"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。"
+      ],
+      "reference_posts": []
+    },
+    {
+      "account": "@inouehousing",
+      "role": "競合",
+      "profile": {
+        "followers": 1065,
+        "total_posts": null,
+        "bio": "イノウエハウジング 福岡県|新築 注文住宅／リノベ。みなさまの大切な想いを真心で築く｡ お客様の大切な想いに応えるべく、これからも、真心を持って建築を続けていきます。モデルハウス「MOKKA」内覧受付中。",
+        "source": {
+          "url": "https://www.instagram.com/inouehousing/",
+          "retrieved_at": "2026-12-12T14:11:19Z",
+          "evidence_excerpt": "* 1,065 followers ... みなさまの大切な想いを真心で築く｡ ... モデルハウス「MOKKA」内覧受付中"
+        }
+      },
+      "retrieved_at": "2026-12-12T14:11:36Z",
+      "coverage": {
+        "period": "2026-12-05T00:00:00+09:00/2026-12-12T00:00:00+09:00",
+        "utc_period": "2026-12-04T15:00:00Z/2026-12-11T15:00:00Z",
+        "complete": false,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。",
+        "weekly_post_count": null,
+        "confirmed_count": 0,
+        "confirmed_post_count": 0
+      },
+      "posts": [],
+      "prior_week_posts": [
+        {
+          "url": "https://www.instagram.com/inouehousing/reel/DgUkKTPDEkD/",
+          "id": "DgUkKTPDEkD",
+          "published_at": "2026-11-29",
+          "time_basis": "Instagram一次ページに日付のみ表示。時刻・タイムゾーン未確認",
+          "type": "reel",
+          "theme": "平屋住宅、造作家具、和の庭、リビングの特等席",
+          "caption_excerpt": "～Cace Studies～【平屋住宅】 ■こだわりの家具と和の庭を愉しむ、リビングの特等席",
+          "caption_structure": {
+            "hook": "「こだわりの家具と和の庭を愉しむ、リビングの特等席」",
+            "explanation": "ケーススタディ／平屋住宅の訴求",
+            "cta": null
+          },
+          "hashtags": [
+            "#新築",
+            "#注文住宅福岡",
+            "#平屋住宅",
+            "#こだわりのリビング",
+            "#造作家具",
+            "#和の庭",
+            "#極上の空間",
+            "#和テイスト",
+            "#モダン",
+            "#小下がり空間",
+            "#ウォークインクローゼット",
+            "#間接照明",
+            "#ガビオン"
+          ],
+          "likes": 17,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/inouehousing/reel/DgUkKTPDEkD/",
+          "evidence_excerpt": "Video ... on November 29, 2026. ... ～Cace Studies～【平屋住宅】 ■こだわりの家具と和の庭を愉しむ、リビングの特等席 ... No comments yet. ... 17",
+          "verification_status": "一次ページで日付・本文・反応を確認。時刻/TZ不明。動画映像自体は未閲覧。"
+        }
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/inouehousing/",
+          "retrieved_at": "2026-12-12T14:11:19Z",
+          "use": "プロフィールと最新フィード時系列"
+        },
+        {
+          "url": "https://www.instagram.com/inouehousing/p/DggsE47Afum/",
+          "retrieved_at": "2026-12-12T14:11:35Z",
+          "use": "最新掲載投稿の日付確認（12/03）、対象週投稿なしの根拠補強"
+        },
+        {
+          "url": "https://www.instagram.com/inouehousing/reel/DgUkKTPDEkD/",
+          "retrieved_at": "2026-12-12T14:11:36Z",
+          "use": "前週投稿の一次本文・日付・反応"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。",
+        "表示フィードの最新は12/03。対象週は確認0件だが完全な投稿なしとは確定しない。"
+      ]
+    },
+    {
+      "account": "@rokka_staff",
+      "role": "競合担当",
+      "profile": {
+        "followers": 476,
+        "total_posts": 171,
+        "bio": "設計士さんとつくる地元の木を使った高性能住宅🌱 最新情報はストーリーズで更新中！",
+        "source": "https://www.instagram.com/rokka_staff/",
+        "retrieved_at": "2026-12-12T14:10:56Z",
+        "evidence_excerpt": "rokka_staff's profile; 476 followers; 105 following; bio: 設計士さんとつくる 地元の木を使った高性能住宅🌱 最新情報はストーリーズで更新中！"
+      },
+      "retrieved_at": "2026-12-12T14:11:34Z",
+      "coverage": {
+        "target_period": "2026-12-05 00:00以上〜2026-12-12 00:00未満 Asia/Tokyo (UTC 2026-12-04 15:00〜2026-12-11 15:00)",
+        "complete": false,
+        "weekly_post_count": null,
+        "confirmed_post_count": 0,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。"
+      },
+      "posts": [],
+      "prior_week_posts": [],
+      "reference_posts": [
+        {
+          "url": "https://www.instagram.com/rokka_staff/reel/De-oO4khmNn/",
+          "id": "De-oO4khmNn",
+          "published_at": "2026-10-26 (表示日; 投稿時刻・タイムゾーン未確認)",
+          "time_basis": "Instagram個別ページの表示日。時刻とタイムゾーンは未確認。",
+          "type": "reel",
+          "theme": "筑後市蔵数の分譲地・土地情報",
+          "caption_excerpt": "＼筑後市蔵数分譲地 土地情報／ 最寄り駅 JR西牟田駅まで車で5分🚗 自転車で10分の距離なので🚲 通勤、通学に便利な立地！ 東西南北ちょっと行けばお店が揃う 静かな住宅街✨ … お問い合わせはこちらへ！",
+          "caption_structure": {
+            "hook": "筑後市蔵数分譲地 土地情報",
+            "explanation": "JR西牟田駅まで車で5分・自転車で10分、周辺に店が揃う静かな住宅街と説明",
+            "cta": "ふれんずで蔵数を検索、お問い合わせ案内"
+          },
+          "hashtags": [
+            "#筑後市",
+            "#西牟田駅",
+            "#蔵数",
+            "#筑後",
+            "#土地"
+          ],
+          "likes": 8,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/rokka_staff/reel/De-oO4khmNn/",
+          "evidence_excerpt": "Video by 六花スタッフ on October 26, 2026. … 8 … No comments yet. … October 26",
+          "verification_status": "verified_reference_only_outside_period",
+          "retrieved_at": "2026-12-12T14:11:34Z",
+          "media_note": "リールの映像自体は閲覧していない。内容・構成の推測を実見扱いしていない。"
+        }
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/rokka_staff/",
+          "retrieved_at": "2026-12-12T14:10:56Z",
+          "method": "web検索後のfetchで個別ページ追跡",
+          "evidence_excerpt": "476 followers; bio; 投稿一覧にVideo by 六花スタッフ on October 26, 2026"
+        },
+        {
+          "url": "https://www.instagram.com/rokka_staff/reel/De-oO4khmNn/",
+          "retrieved_at": "2026-12-12T14:11:34Z",
+          "method": "公開個別ページfetch",
+          "evidence_excerpt": "Video by 六花スタッフ on October 26, 2026; キャプションと8 likes、No comments yet."
+        },
+        {
+          "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frokka_staff%2F&is_from_rle",
+          "retrieved_at": "2026-12-12T14:11:13Z",
+          "method": "独立ブラウザでのプロフィール遷移",
+          "evidence_excerpt": "Log into Instagram; login inputs shown"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。",
+        "表示フィードの最新は2026/10/26。対象週取得不能。"
+      ]
+    },
+    {
+      "account": "@hooop.inc",
+      "role": "競合担当",
+      "profile": {
+        "followers": 1395,
+        "total_posts": null,
+        "bio": "株式会社HOOOP【佐賀/福岡/新築/注文住宅/リフォーム/店舗デザイン/外構】\n▪️「ふくおか・さが 家づくりの本」に掲載！ ▪️新築・リノベーション・店舗改装が得意‼︎ ▪️何事にも全力な社長の日常はストーリーズで‼︎ 質問やご相談などDMにてお気軽にどうぞ ❤︎",
+        "source": {
+          "url": "https://www.instagram.com/hooop.inc/",
+          "retrieved_at": "2026-12-12T14:11:06Z",
+          "excerpt": "1,395 followers; 404 following; bio includes『新築・リノベーション・店舗改装が得意』and DM inquiry invitation."
+        }
+      },
+      "retrieved_at": "2026-12-12T14:11:38Z",
+      "coverage": {
+        "timezone": "Asia/Tokyo",
+        "period": "2026-12-05T00:00:00+09:00以上〜2026-12-12T00:00:00+09:00未満（UTC 2026-12-04T15:00:00Z〜2026-12-11T15:00:00Z）",
+        "complete": false,
+        "post_count": null,
+        "confirmed_posts": 0,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。",
+        "weekly_post_count": null,
+        "confirmed_post_count": 0
+      },
+      "posts": [],
+      "prior_week_posts": [],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/hooop.inc/",
+          "retrieved_at": "2026-12-12T14:11:06Z",
+          "kind": "Instagram一次プロフィールページ",
+          "excerpt": "1,395 followers; 404 following; bio記載。表示投稿の日付: 2025-11-27, 2025-11-22, 2025-11-20等。"
+        },
+        {
+          "url": "https://www.instagram.com/p/DRjyNIJAeE9/",
+          "retrieved_at": "2026-12-12T14:11:38Z",
+          "kind": "Instagram投稿一次ページ・過去参考のみ",
+          "excerpt": "Photo ... on November 27, 2025; 本文は吹き抜けLDK、猫と暮らす工夫、問い合わせDM/コメントCTA。表示31 likes、No comments yet."
+        },
+        {
+          "url": "https://www.instagram.com/p/DRW6NQ5ga27/",
+          "retrieved_at": "2026-12-12T14:11:38Z",
+          "kind": "Instagram投稿一次ページ・過去参考のみ",
+          "excerpt": "Photo ... on November 22, 2025; 本文はLDK、ステンドガラスドア、趣味スペース。表示31 likes、No comments yet."
+        },
+        {
+          "url": "https://www.instagram.com/p/DO0sIingbrQ/",
+          "retrieved_at": "2026-12-12T14:11:21Z",
+          "kind": "Instagram投稿一次ページ・過去参考のみ",
+          "excerpt": "Photo ... on September 20, 2025; 家づくりの始め方をシリーズで紹介。表示20 likes、No comments yet."
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。",
+        "表示フィードは2025/11までの過去投稿。対象週取得不能。"
+      ]
+    },
+    {
+      "account": "@eternal_designlife",
+      "role": "競合",
+      "profile": {
+        "followers": 604,
+        "total_posts": null,
+        "bio": "株式会社ETERNAL | 佐賀県唐津市 | 新築・注文住宅・リフォーム\n唐津市の工務店.シンプルな平屋を建てています。デザイン性･省エネ･耐震･性能はもちろん、プライバシーにも優れた建物です。中庭から差し込む光、家事動線にも優れた家づくりをお手伝いします。",
+        "source": {
+          "url": "https://www.instagram.com/eternal_designlife/",
+          "retrieved_at": "2026-12-12T14:10:57Z",
+          "evidence_excerpt": "604 followers · 621 following"
+        }
+      },
+      "retrieved_at": "2026-12-12T14:11:33Z",
+      "coverage": {
+        "period": "2026-12-05 00:00以上〜2026-12-12 00:00未満 Asia/Tokyo（UTC 2026-12-04 15:00〜2026-12-11 15:00）",
+        "complete": false,
+        "reason": "公開個別ページで確認できた表示日ベースの投稿数。フィードの網羅性と正確な投稿時刻・タイムゾーンは未確認。",
+        "confirmed_post_count": 1,
+        "surfaced_candidate_count": 1,
+        "weekly_post_count": null
+      },
+      "posts": [
+        {
+          "url": "https://www.instagram.com/eternal_designlife/p/DgpO4mwhFNv/",
+          "id": "DgpO4mwhFNv",
+          "published_at": "2026-12-07",
+          "time_basis": "Instagram個別ページのDecember 07, 2026表示。時刻・タイムゾーン未確認。",
+          "type": "写真系投稿（Photo表記。単写真・カルーセル未区別）",
+          "theme": "和モダン住宅の完成見学会告知",
+          "caption_excerpt": "完成見学会開催のお知らせ。上質な和の空間で、心が整う暮らし。開催期間2026年12月13日（日）〜12月20日（日）、9:00〜、佐賀県唐津市厳木町、完全予約制。ご予約はメッセージ。",
+          "caption_structure": {
+            "hook": "完成見学会開催のお知らせ／上質な和の空間で、心が整う暮らし。",
+            "explanation": "和モダン・造作と投稿者が説明する換気/断熱性能→素材を現地体感する価値→日時・場所・予約条件。",
+            "cta": "メッセージによる完全予約制見学会予約"
+          },
+          "hashtags": [],
+          "likes": 34,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null,
+          "evidence_source": "https://www.instagram.com/eternal_designlife/p/DgpO4mwhFNv/",
+          "evidence_excerpt": "Photo ... on December 07, 2026; AI content; 完成見学会開催のお知らせ; 開催期間2026年12月13日（日）〜12月20日（日）; No comments yet.; 34",
+          "verification_status": "個別一次ページで表示日・本文・公開反応確認。AI contentラベルあり、生成箇所は不明。性能等は投稿者の説明。本文にハッシュタグなし。画像本体未実見。",
+          "retrieved_at": "2026-12-12T14:12:49Z"
+        }
+      ],
+      "prior_week_posts": [],
+      "findings": [],
+      "sources": [
+        {
+          "url": "https://www.instagram.com/eternal_designlife/",
+          "retrieved_at": "2026-12-12T14:10:57Z",
+          "purpose": "プロフィール・掲載投稿の確認"
+        },
+        {
+          "url": "https://www.instagram.com/eternal_designlife/p/DbSvm97CXse/",
+          "retrieved_at": "2026-12-12T14:11:26Z",
+          "purpose": "投稿本文・表示日・関連投稿の確認"
+        },
+        {
+          "url": "https://www.instagram.com/eternal_designlife/p/DIASfhlh_mQ/",
+          "retrieved_at": "2026-12-12T14:11:32Z",
+          "purpose": "投稿本文・表示日・関連投稿の確認"
+        },
+        {
+          "url": "https://www.instagram.com/eternal_designlife/p/DHsLYpyhTfh/",
+          "retrieved_at": "2026-12-12T14:11:33Z",
+          "purpose": "投稿本文・表示日・関連投稿の確認"
+        },
+        {
+          "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Feternal_designlife%2F&is_from_rle",
+          "retrieved_at": "2026-12-12T14:11:11Z",
+          "purpose": "独立ブラウザでのアクセス確認。ログイン要求を確認、ログイン操作なし"
+        },
+        {
+          "url": "https://www.instagram.com/eternal_designlife/p/DgpO4mwhFNv/",
+          "retrieved_at": "2026-12-12T14:12:49Z",
+          "evidence_excerpt": "Photo ... on December 07, 2026; AI content; 完成見学会開催のお知らせ; 開催期間2026年12月13日（日）〜12月20日（日）; No comments yet.; 34",
+          "method": "親担当の追加個別ページfetch"
+        }
+      ],
+      "gaps": [
+        "週総投稿数と投稿時刻・タイムゾーン未確認。画像・動画本体未実見。競合のリーチ・保存・シェア等は未取得。",
+        "12/07候補は個別ページで本文・いいね34・コメントなし・タグなしを追加確認。"
+      ]
+    }
+  ]
+}

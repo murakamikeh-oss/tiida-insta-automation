@@ -1,0 +1,325 @@
+{
+  "metadata": {
+    "period_start_jst": "2026-12-05T00:00:00+09:00",
+    "period_end_exclusive_jst": "2026-12-12T00:00:00+09:00",
+    "proposal_period": "2026-12-14/2026-12-20",
+    "public_dates_note": "競合はInstagram表示日ベース。12/05表示の1投稿は週開始日のため厳密JST帰属未確定。",
+    "all_competitor_week_totals": null
+  },
+  "self_current": {
+    "post_count": 3,
+    "sums": {
+      "likes": 2,
+      "comments": 0,
+      "views": 215,
+      "reach": 96,
+      "saves": 0,
+      "shares": 0
+    },
+    "mean_public_reactions": 0.6666666666666666,
+    "mean_public_er_followers_pct": 0.11594202898550725,
+    "save_rate_reach_pct": 0.0
+  },
+  "self_prior_same_snapshot": {
+    "post_count": 2,
+    "sums": {
+      "likes": 6,
+      "comments": 0,
+      "views": 219,
+      "reach": 78,
+      "saves": 1,
+      "shares": 0
+    },
+    "mean_public_reactions": 3.0,
+    "mean_public_er_followers_pct": 0.5217391304347827,
+    "save_rate_reach_pct": 1.282051282051282
+  },
+  "self_carousel_current": {
+    "post_count": 2,
+    "sums": {
+      "likes": 1,
+      "comments": 0,
+      "views": 159,
+      "reach": 53,
+      "saves": 0,
+      "shares": 0
+    },
+    "mean_public_reactions": 0.5,
+    "mean_public_er_followers_pct": 0.08695652173913043,
+    "save_rate_reach_pct": 0.0
+  },
+  "competitors": [
+    {
+      "account": "@kicocochi_kobo",
+      "confirmed_posts": 1,
+      "measurable_posts": 1,
+      "followers": 3032,
+      "metrics": {
+        "post_count": 1,
+        "sums": {
+          "likes": 37,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": 37.0,
+        "mean_public_er_followers_pct": 1.220316622691293,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {
+        "#木ここち建築工房": 1,
+        "#八女市星野村の工務店": 1,
+        "#里山ながや": 1,
+        "#里山暮らし": 1
+      }
+    },
+    {
+      "account": "@placehome",
+      "confirmed_posts": 4,
+      "measurable_posts": 4,
+      "followers": 3453,
+      "metrics": {
+        "post_count": 4,
+        "sums": {
+          "likes": 60,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": 15.0,
+        "mean_public_er_followers_pct": 0.4344048653344918,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {
+        "#佐賀注文住宅": 4,
+        "#佐賀家づくり": 3,
+        "#間接照明": 2,
+        "#下り天井": 2,
+        "#キッチン": 1,
+        "#佐賀イベント": 1,
+        "#オーナーズ会": 1,
+        "#佐賀マルシェ": 1,
+        "#プレースホーム": 1,
+        "#二世帯": 1,
+        "#塗り壁": 1,
+        "#木目天井": 1,
+        "#色漆喰": 1
+      }
+    },
+    {
+      "account": "@eda_kensetsu",
+      "confirmed_posts": 2,
+      "measurable_posts": 2,
+      "followers": 1440,
+      "metrics": {
+        "post_count": 2,
+        "sums": {
+          "likes": 66,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": 33.0,
+        "mean_public_er_followers_pct": 2.2916666666666665,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {
+        "#江田建設": 1,
+        "#木と光の家": 1,
+        "#クリスマスリース": 1,
+        "#リース作り": 1,
+        "#鳥栖イベント": 1,
+        "#鳥栖の工務店": 1,
+        "#佐賀の家づくり": 1,
+        "#地鎮祭": 1,
+        "#大工": 1,
+        "#木の家": 1
+      }
+    },
+    {
+      "account": "@irodori8223",
+      "confirmed_posts": 2,
+      "measurable_posts": 2,
+      "followers": null,
+      "metrics": {
+        "post_count": 2,
+        "sums": {
+          "likes": 47,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": 23.5,
+        "mean_public_er_followers_pct": null,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {
+        "#久留米市注文住宅": 1,
+        "#外構工事": 1,
+        "#造園工事": 1,
+        "#庭のある暮らし": 1,
+        "#浦田庭園設計事務所": 1,
+        "#リフォーム": 1,
+        "#リフォーム工事": 1,
+        "#部分リノベーション": 1,
+        "#工務店": 1,
+        "#工務店探し": 1
+      }
+    },
+    {
+      "account": "@torikaihome",
+      "confirmed_posts": 3,
+      "measurable_posts": 3,
+      "followers": 2345,
+      "metrics": {
+        "post_count": 3,
+        "sums": {
+          "likes": 30,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": 10.0,
+        "mean_public_er_followers_pct": 0.42643923240938164,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {
+        "#トリカイホーム": 2,
+        "#基山モデルハウス": 2,
+        "#佐賀注文住宅": 2,
+        "#LDKのある暮らし": 1,
+        "#家族の時間": 1,
+        "#ワークスペース": 1,
+        "#造作カウンターデスク": 1
+      }
+    },
+    {
+      "account": "@inouehousing",
+      "confirmed_posts": 0,
+      "measurable_posts": 0,
+      "followers": 1065,
+      "metrics": {
+        "post_count": 0,
+        "sums": {
+          "likes": null,
+          "comments": null,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": null,
+        "mean_public_er_followers_pct": null,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {}
+    },
+    {
+      "account": "@rokka_staff",
+      "confirmed_posts": 0,
+      "measurable_posts": 0,
+      "followers": 476,
+      "metrics": {
+        "post_count": 0,
+        "sums": {
+          "likes": null,
+          "comments": null,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": null,
+        "mean_public_er_followers_pct": null,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {}
+    },
+    {
+      "account": "@hooop.inc",
+      "confirmed_posts": 0,
+      "measurable_posts": 0,
+      "followers": 1395,
+      "metrics": {
+        "post_count": 0,
+        "sums": {
+          "likes": null,
+          "comments": null,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": null,
+        "mean_public_er_followers_pct": null,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {}
+    },
+    {
+      "account": "@eternal_designlife",
+      "confirmed_posts": 1,
+      "measurable_posts": 1,
+      "followers": 604,
+      "metrics": {
+        "post_count": 1,
+        "sums": {
+          "likes": 34,
+          "comments": 0,
+          "views": null,
+          "reach": null,
+          "saves": null,
+          "shares": null
+        },
+        "mean_public_reactions": 34.0,
+        "mean_public_er_followers_pct": 5.629139072847682,
+        "save_rate_reach_pct": null
+      },
+      "hashtags": {}
+    }
+  ],
+  "self_time_rows": [
+    {
+      "date": "2026-12-06",
+      "weekday": "日",
+      "time_jst": "20:00:52",
+      "type": "Reel/video",
+      "reach": 43,
+      "views": 56,
+      "likes": 1,
+      "saves": 0
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "火",
+      "time_jst": "19:00:13",
+      "type": "Carousel",
+      "reach": 29,
+      "views": 86,
+      "likes": 1,
+      "saves": 0
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "金",
+      "time_jst": "19:00:09",
+      "type": "Carousel",
+      "reach": 24,
+      "views": 73,
+      "likes": 0,
+      "saves": 0
+    }
+  ],
+  "competitor_confirmed_posts": 13,
+  "competitor_accounts_with_posts": 6
+}
