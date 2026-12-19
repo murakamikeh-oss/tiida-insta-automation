@@ -1,0 +1,501 @@
+{
+  "calculation_engine": "Python 3 standard library",
+  "formulas": {
+    "public_er_percent": "mean(likes + comments) / retrieved_followers * 100",
+    "public_reactions_average": "sum(likes + comments) / number_of_confirmed_posts",
+    "saved_per_reach_percent": "sum(saved) / sum(post_reach) * 100",
+    "change_percent": "(current / previous - 1) * 100; previous=0ならnull",
+    "missing_values": "未取得はnull。未確認投稿数0の反応合計・平均・ERはnull。"
+  },
+  "metadata": {
+    "period_start_jst": "2026-12-12T00:00:00+09:00",
+    "period_end_exclusive_jst": "2026-12-19T00:00:00+09:00",
+    "self_retrieved_at_jst": "2026-12-19T13:32:16+09:00",
+    "competitor_retrieved_date": "2026-12-19",
+    "competitor_date_policy": "11投稿すべて表示日ベース参考。厳密JST週総数は全社null。境界日の12/12と12/18を除いた8投稿も補助表示であって厳密週総数ではない。"
+  },
+  "self": {
+    "current": {
+      "posts": 2,
+      "public_reactions_total": 2,
+      "public_reactions_average": 1.0,
+      "public_er_percent": 0.17271157167530224,
+      "likes_sum": 2,
+      "comments_sum": 0,
+      "saved_sum": 0,
+      "views_sum": 188,
+      "shares_sum": 0,
+      "reach_sum_non_unique": 55,
+      "saved_per_reach_percent": 0.0,
+      "reach_sum_non_unique_per_post": 27.5,
+      "views_sum_per_post": 94.0,
+      "saved_sum_per_post": 0.0
+    },
+    "previous_same_retrieval_date": {
+      "posts": 3,
+      "public_reactions_total": 4,
+      "public_reactions_average": 1.3333333333333333,
+      "public_er_percent": 0.23028209556706963,
+      "likes_sum": 4,
+      "comments_sum": 0,
+      "saved_sum": 1,
+      "views_sum": 301,
+      "shares_sum": 0,
+      "reach_sum_non_unique": 124,
+      "saved_per_reach_percent": 0.8064516129032258,
+      "reach_sum_non_unique_per_post": 41.333333333333336,
+      "views_sum_per_post": 100.33333333333333,
+      "saved_sum_per_post": 0.3333333333333333
+    },
+    "changes": {
+      "posts": {
+        "absolute_change": -1,
+        "percent_change": -33.333333333333336
+      },
+      "public_reactions_total": {
+        "absolute_change": -2,
+        "percent_change": -50.0
+      },
+      "public_reactions_average": {
+        "absolute_change": -0.33333333333333326,
+        "percent_change": -25.0
+      },
+      "public_er_percent": {
+        "absolute_change": -0.057570523891767394,
+        "percent_change": -24.99999999999999
+      },
+      "saved_sum": {
+        "absolute_change": -1,
+        "percent_change": -100.0
+      },
+      "reach_sum_non_unique": {
+        "absolute_change": -69,
+        "percent_change": -55.64516129032258
+      },
+      "views_sum": {
+        "absolute_change": -113,
+        "percent_change": -37.54152823920266
+      },
+      "reach_sum_non_unique_per_post": {
+        "absolute_change": -13.833333333333336,
+        "percent_change": -33.46774193548387
+      },
+      "views_sum_per_post": {
+        "absolute_change": -6.333333333333329,
+        "percent_change": -6.312292358803983
+      }
+    },
+    "follower_snapshot_change": {
+      "previous_followers": 575,
+      "current_followers": 579,
+      "previous_retrieved_at_utc": "2026-12-12T14:10:52Z",
+      "current_retrieved_at_jst": "2026-12-19T13:32:16+09:00",
+      "estimated_net_change": 4,
+      "percent_change": 0.6956521739130435,
+      "interpretation": "取得時点間の純増推定。対象週内に発生したフォロー・解除数ではない。"
+    },
+    "latest_20_frequency_reference": {
+      "posts": 20,
+      "span_days": 50.88099537037037,
+      "extrapolated_posts_per_30_days": 11.792222137804307,
+      "note": "期間外を含む長期頻度の単純外挿。対象週集計に使用しない。"
+    }
+  },
+  "competitors": [
+    {
+      "account": "@kicocochi_kobo",
+      "followers": 3033,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 2,
+        "public_reactions_total": 75,
+        "public_reactions_average": 37.5,
+        "public_er_percent": 1.2363996043521266,
+        "likes_sum": 75,
+        "comments_sum": 0
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 2,
+        "public_reactions_total": 75,
+        "public_reactions_average": 37.5,
+        "public_er_percent": 1.2363996043521266,
+        "likes_sum": 75,
+        "comments_sum": 0
+      },
+      "boundary_date_sample_count": 0,
+      "hashtag_frequency": [
+        {
+          "hashtag": "#木ここち建築工房",
+          "count": 2,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#八女市星野村の工務店",
+          "count": 2,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#里山ながや",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#里山暮らし",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#冬まつり",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#星野村",
+          "count": 1,
+          "denominator_posts": 2
+        }
+      ]
+    },
+    {
+      "account": "@placehome",
+      "followers": 3452,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 3,
+        "public_reactions_total": 39,
+        "public_reactions_average": 13.0,
+        "public_er_percent": 0.3765932792584009,
+        "likes_sum": 39,
+        "comments_sum": 0
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 1,
+        "public_reactions_total": 14,
+        "public_reactions_average": 14.0,
+        "public_er_percent": 0.4055619930475087,
+        "likes_sum": 14,
+        "comments_sum": 0
+      },
+      "boundary_date_sample_count": 2,
+      "hashtag_frequency": [
+        {
+          "hashtag": "#佐賀注文住宅",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#佐賀家づくり",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#八角形",
+          "count": 2,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#カウンター",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#半造作洗面台",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#木目天井",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#r壁",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#書斎",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#イギリスアンティーク",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#平屋",
+          "count": 1,
+          "denominator_posts": 3
+        }
+      ]
+    },
+    {
+      "account": "@eda_kensetsu",
+      "followers": 1441,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "boundary_date_sample_count": 0,
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@irodori8223",
+      "followers": 774,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 2,
+        "public_reactions_total": 62,
+        "public_reactions_average": 31.0,
+        "public_er_percent": 4.0051679586563305,
+        "likes_sum": 62,
+        "comments_sum": 0
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 1,
+        "public_reactions_total": 31,
+        "public_reactions_average": 31.0,
+        "public_er_percent": 4.0051679586563305,
+        "likes_sum": 31,
+        "comments_sum": 0
+      },
+      "boundary_date_sample_count": 1,
+      "hashtag_frequency": [
+        {
+          "hashtag": "#雑木の庭",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#庭のある暮らし",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#平屋の暮らし",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#外構デザイン",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#八女市注文住宅",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#焼杉",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#漆喰外壁",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#自然素材の家",
+          "count": 1,
+          "denominator_posts": 2
+        }
+      ]
+    },
+    {
+      "account": "@torikaihome",
+      "followers": 2358,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 3,
+        "public_reactions_total": 33,
+        "public_reactions_average": 11.0,
+        "public_er_percent": 0.46649703138252757,
+        "likes_sum": 33,
+        "comments_sum": 0
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 3,
+        "public_reactions_total": 33,
+        "public_reactions_average": 11.0,
+        "public_er_percent": 0.46649703138252757,
+        "likes_sum": 33,
+        "comments_sum": 0
+      },
+      "boundary_date_sample_count": 0,
+      "hashtag_frequency": [
+        {
+          "hashtag": "#トリカイホーム",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#基山モデルハウス",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#佐賀注文住宅",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#ウォークインクローゼット",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#収納のある暮らし",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#シューズクローク",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#玄関ホール",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#パントリーのある家",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#家事動線",
+          "count": 1,
+          "denominator_posts": 3
+        }
+      ]
+    },
+    {
+      "account": "@inouehousing",
+      "followers": 1073,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "boundary_date_sample_count": 0,
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@rokka_staff",
+      "followers": 473,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "boundary_date_sample_count": 0,
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@hooop.inc",
+      "followers": 1392,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 0,
+        "public_reactions_total": null,
+        "public_reactions_average": null,
+        "public_er_percent": null,
+        "likes_sum": null,
+        "comments_sum": null
+      },
+      "boundary_date_sample_count": 0,
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@eternal_designlife",
+      "followers": 633,
+      "strict_jst_week_total": null,
+      "display_date_sample": {
+        "posts": 1,
+        "public_reactions_total": 20,
+        "public_reactions_average": 20.0,
+        "public_er_percent": 3.15955766192733,
+        "likes_sum": 20,
+        "comments_sum": 0
+      },
+      "display_date_sample_excluding_boundary_dates": {
+        "posts": 1,
+        "public_reactions_total": 20,
+        "public_reactions_average": 20.0,
+        "public_er_percent": 3.15955766192733,
+        "likes_sum": 20,
+        "comments_sum": 0
+      },
+      "boundary_date_sample_count": 0,
+      "hashtag_frequency": []
+    }
+  ],
+  "sample_counts": {
+    "competitor_accounts": 9,
+    "accounts_with_display_date_sample": 5,
+    "competitor_display_date_posts": 11,
+    "boundary_date_posts": 3,
+    "competitor_strict_jst_week_totals_known": 0
+  },
+  "proposed_test_thresholds": {
+    "status": "改善目標・運用上の判断基準。実測値・業界標準ではない。",
+    "carousel_48h_saved": 1,
+    "carousel_7d_saved": 2,
+    "reel_48h_comments": 1,
+    "reel_7d_comments": 2,
+    "feed_48h_reach_each": 30,
+    "feed_7d_reach_each": 40,
+    "timing_paired_posts_per_format_each_slot_min": 3,
+    "timing_consistency_min_pairs": 2,
+    "timing_median_48h_reach_ratio_min": 1.2
+  }
+}

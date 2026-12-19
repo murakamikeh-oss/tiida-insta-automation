@@ -1,0 +1,1363 @@
+{
+  "account": "@tiida_saga",
+  "retrieved_at_jst": "2026-12-19T13:32:16+09:00",
+  "period_start_jst": "2026-12-12T00:00:00+09:00",
+  "period_end_exclusive_jst": "2026-12-19T00:00:00+09:00",
+  "previous_period_start_jst": "2026-12-05T00:00:00+09:00",
+  "previous_period_end_exclusive_jst": "2026-12-12T00:00:00+09:00",
+  "followers": 579,
+  "media_count": 334,
+  "weekly_total_posts": 2,
+  "previous_weekly_total_posts": 3,
+  "posts": [
+    {
+      "id": "18084604400401011",
+      "source_url": "https://www.instagram.com/p/DhFfSDHiDyX/",
+      "timestamp_jst": "2026-12-18T19:00:15+09:00",
+      "cohort": "current",
+      "format": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "reach": 20,
+      "views": 86,
+      "shares": 0,
+      "caption": "ワークスペース🌿\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "raw_insights": {
+        "data": [
+          {
+            "name": "shares",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Shares",
+            "description": "The number of shares of your post.",
+            "id": "18084604400401011/insights/shares/lifetime"
+          },
+          {
+            "name": "comments",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Comments",
+            "description": "The number of comments on your post.",
+            "id": "18084604400401011/insights/comments/lifetime"
+          },
+          {
+            "name": "likes",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Likes",
+            "description": "The number of likes on your post.",
+            "id": "18084604400401011/insights/likes/lifetime"
+          },
+          {
+            "name": "saved",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Saved",
+            "description": "The number of saves of your post.",
+            "id": "18084604400401011/insights/saved/lifetime"
+          },
+          {
+            "name": "total_interactions",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Post interactions",
+            "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+            "id": "18084604400401011/insights/total_interactions/lifetime"
+          },
+          {
+            "name": "reach",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 20
+              }
+            ],
+            "title": "Accounts reached",
+            "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+            "id": "18084604400401011/insights/reach/lifetime"
+          },
+          {
+            "name": "views",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 86
+              }
+            ],
+            "title": "Views",
+            "description": "The number of times your post was played or displayed.",
+            "id": "18084604400401011/insights/views/lifetime"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17910933603655795",
+      "source_url": "https://www.instagram.com/p/Dg9w7WGDZG7/",
+      "timestamp_jst": "2026-12-15T19:00:31+09:00",
+      "cohort": "current",
+      "format": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "reach": 35,
+      "views": 102,
+      "shares": 0,
+      "caption": "開放感のある空間✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "raw_insights": {
+        "data": [
+          {
+            "name": "shares",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Shares",
+            "description": "The number of shares of your post.",
+            "id": "17910933603655795/insights/shares/lifetime"
+          },
+          {
+            "name": "comments",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Comments",
+            "description": "The number of comments on your post.",
+            "id": "17910933603655795/insights/comments/lifetime"
+          },
+          {
+            "name": "likes",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Likes",
+            "description": "The number of likes on your post.",
+            "id": "17910933603655795/insights/likes/lifetime"
+          },
+          {
+            "name": "saved",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Saved",
+            "description": "The number of saves of your post.",
+            "id": "17910933603655795/insights/saved/lifetime"
+          },
+          {
+            "name": "total_interactions",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Post interactions",
+            "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+            "id": "17910933603655795/insights/total_interactions/lifetime"
+          },
+          {
+            "name": "reach",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 35
+              }
+            ],
+            "title": "Accounts reached",
+            "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+            "id": "17910933603655795/insights/reach/lifetime"
+          },
+          {
+            "name": "views",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 102
+              }
+            ],
+            "title": "Views",
+            "description": "The number of times your post was played or displayed.",
+            "id": "17910933603655795/insights/views/lifetime"
+          }
+        ]
+      }
+    },
+    {
+      "id": "18116879651259790",
+      "source_url": "https://www.instagram.com/p/DgzdtJjDYDD/",
+      "timestamp_jst": "2026-12-11T19:00:09+09:00",
+      "cohort": "previous",
+      "format": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "likes": 2,
+      "comments": 0,
+      "saved": 1,
+      "reach": 39,
+      "views": 137,
+      "shares": 0,
+      "caption": "安らぐ寝室✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "raw_insights": {
+        "data": [
+          {
+            "name": "shares",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Shares",
+            "description": "The number of shares of your post.",
+            "id": "18116879651259790/insights/shares/lifetime"
+          },
+          {
+            "name": "comments",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Comments",
+            "description": "The number of comments on your post.",
+            "id": "18116879651259790/insights/comments/lifetime"
+          },
+          {
+            "name": "likes",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 2
+              }
+            ],
+            "title": "Likes",
+            "description": "The number of likes on your post.",
+            "id": "18116879651259790/insights/likes/lifetime"
+          },
+          {
+            "name": "saved",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Saved",
+            "description": "The number of saves of your post.",
+            "id": "18116879651259790/insights/saved/lifetime"
+          },
+          {
+            "name": "total_interactions",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 3
+              }
+            ],
+            "title": "Post interactions",
+            "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+            "id": "18116879651259790/insights/total_interactions/lifetime"
+          },
+          {
+            "name": "reach",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 39
+              }
+            ],
+            "title": "Accounts reached",
+            "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+            "id": "18116879651259790/insights/reach/lifetime"
+          },
+          {
+            "name": "views",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 137
+              }
+            ],
+            "title": "Views",
+            "description": "The number of times your post was played or displayed.",
+            "id": "18116879651259790/insights/views/lifetime"
+          }
+        ]
+      }
+    },
+    {
+      "id": "18256135621311285",
+      "source_url": "https://www.instagram.com/p/DgrvVBggPjh/",
+      "timestamp_jst": "2026-12-08T19:00:13+09:00",
+      "cohort": "previous",
+      "format": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "reach": 37,
+      "views": 100,
+      "shares": 0,
+      "caption": "洗面スペース✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "raw_insights": {
+        "data": [
+          {
+            "name": "shares",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Shares",
+            "description": "The number of shares of your post.",
+            "id": "18256135621311285/insights/shares/lifetime"
+          },
+          {
+            "name": "comments",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Comments",
+            "description": "The number of comments on your post.",
+            "id": "18256135621311285/insights/comments/lifetime"
+          },
+          {
+            "name": "likes",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Likes",
+            "description": "The number of likes on your post.",
+            "id": "18256135621311285/insights/likes/lifetime"
+          },
+          {
+            "name": "saved",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Saved",
+            "description": "The number of saves of your post.",
+            "id": "18256135621311285/insights/saved/lifetime"
+          },
+          {
+            "name": "total_interactions",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Post interactions",
+            "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+            "id": "18256135621311285/insights/total_interactions/lifetime"
+          },
+          {
+            "name": "reach",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 37
+              }
+            ],
+            "title": "Accounts reached",
+            "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+            "id": "18256135621311285/insights/reach/lifetime"
+          },
+          {
+            "name": "views",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 100
+              }
+            ],
+            "title": "Views",
+            "description": "The number of times your post was played or displayed.",
+            "id": "18256135621311285/insights/views/lifetime"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17958961581335143",
+      "source_url": "https://www.instagram.com/reel/DgmsqdjCrm9/",
+      "timestamp_jst": "2026-12-06T20:00:52+09:00",
+      "cohort": "previous",
+      "format": "VIDEO",
+      "media_product_type": "REELS",
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "reach": 48,
+      "views": 64,
+      "shares": 0,
+      "caption": "──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+      "hashtags": [
+        "#NaturalHome",
+        "#ティーダ建築工房",
+        "#佐賀工務店",
+        "#佐賀暮らし"
+      ],
+      "raw_insights": {
+        "data": [
+          {
+            "name": "shares",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Shares",
+            "description": "The number of shares of your reel.",
+            "id": "17958961581335143/insights/shares/lifetime"
+          },
+          {
+            "name": "comments",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Comments",
+            "description": "The number of comments on your reel.",
+            "id": "17958961581335143/insights/comments/lifetime"
+          },
+          {
+            "name": "likes",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Likes",
+            "description": "The number of likes on your reel.",
+            "id": "17958961581335143/insights/likes/lifetime"
+          },
+          {
+            "name": "saved",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 0
+              }
+            ],
+            "title": "Saved",
+            "description": "The number of saves of your reel.",
+            "id": "17958961581335143/insights/saved/lifetime"
+          },
+          {
+            "name": "total_interactions",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 1
+              }
+            ],
+            "title": "Reels interactions",
+            "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+            "id": "17958961581335143/insights/total_interactions/lifetime"
+          },
+          {
+            "name": "reach",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 48
+              }
+            ],
+            "title": "Accounts reached",
+            "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+            "id": "17958961581335143/insights/reach/lifetime"
+          },
+          {
+            "name": "views",
+            "period": "lifetime",
+            "values": [
+              {
+                "value": 64
+              }
+            ],
+            "title": "Views",
+            "description": "The number of times your reels was played or displayed.",
+            "id": "17958961581335143/insights/views/lifetime"
+          }
+        ]
+      }
+    }
+  ],
+  "previous_profile_snapshot": {
+    "followers": 575,
+    "total_posts": 332,
+    "bio": "新築・リフォーム・リノベーションまで対応🔩\n佐賀のおうちを支えるパートナーです🔧\n📍佐賀市・みやき町・鳥栖市・基山町・神埼市・吉野ヶ里町 他\n👍 住まいづくりに役立つ情報発信中📣",
+    "source": {
+      "url": "https://www.instagram.com/tiida_saga/",
+      "method": "Instagram MCP get_account_info",
+      "retrieved_at": "2026-12-12T14:10:52Z",
+      "evidence_excerpt": "Username: @tiida_saga; Followers: 575; Posts: 332"
+    },
+    "name": "サンゴのぬり壁の家｜美ゅら家ulu"
+  },
+  "follower_snapshot_change": {
+    "previous_followers": 575,
+    "current_followers": 579,
+    "previous_retrieved_at_utc": "2026-12-12T14:10:52Z",
+    "current_retrieved_at_jst": "2026-12-19T13:32:16+09:00",
+    "estimated_net_change": 4,
+    "percent_change": 0.6956521739130435,
+    "interpretation": "取得時点間の純増推定。対象週内に発生したフォロー・解除数ではない。"
+  },
+  "metric_notes": [
+    "当週2件と前週3件は2026-12-19の同取得日で再取得したlifetime累計",
+    "reach合算は投稿間で重複するため週次ユニーク人数ではない",
+    "viewsはAPIの再生または表示回数。リール再生数との同一視なし",
+    "前週レポートに保存された12/12時点のInsights値は週比較に使わない",
+    "画像・各スライド・映像は未実見。プロフィールアクション、フォロー帰属、DM、フォロワー活動時間は未取得"
+  ],
+  "source_files": {
+    "official_parent_input": "/home/ubuntu/instagram-analysis-20261219/self_input.json",
+    "official_parent_post_list": "/home/ubuntu/instagram-analysis-20261219/self_posts_raw.json",
+    "official_parent_profile": "/home/ubuntu/instagram-analysis-20261219/self_profile_raw.json",
+    "previous_profile_source": "/home/ubuntu/instagram-analysis-20261219/previous_self_20261212.json"
+  },
+  "raw_mcp_input": {
+    "account": "tiida_saga",
+    "retrieved_at_jst": "2026-12-19T13:32:16+09:00",
+    "period_start_jst": "2026-12-12T00:00:00+09:00",
+    "period_end_exclusive_jst": "2026-12-19T00:00:00+09:00",
+    "followers": 579,
+    "media_count": 334,
+    "previous_report_profile": {
+      "retrieved_date": "2026-12-12",
+      "followers": 575
+    },
+    "posts": [
+      {
+        "id": "18084604400401011",
+        "caption": "ワークスペース🌿\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhFfSDHiDyX/",
+        "timestamp": "2026-12-18T10:00:15+0000",
+        "posted_jst": "2026-12-18T19:00:15+09:00",
+        "hashtags": [
+          "#NaturalHome",
+          "#ティーダ建築工房",
+          "#佐賀工務店",
+          "#佐賀暮らし"
+        ],
+        "insights": {
+          "data": [
+            {
+              "name": "shares",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Shares",
+              "description": "The number of shares of your post.",
+              "id": "18084604400401011/insights/shares/lifetime"
+            },
+            {
+              "name": "comments",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Comments",
+              "description": "The number of comments on your post.",
+              "id": "18084604400401011/insights/comments/lifetime"
+            },
+            {
+              "name": "likes",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Likes",
+              "description": "The number of likes on your post.",
+              "id": "18084604400401011/insights/likes/lifetime"
+            },
+            {
+              "name": "saved",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Saved",
+              "description": "The number of saves of your post.",
+              "id": "18084604400401011/insights/saved/lifetime"
+            },
+            {
+              "name": "total_interactions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Post interactions",
+              "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+              "id": "18084604400401011/insights/total_interactions/lifetime"
+            },
+            {
+              "name": "reach",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 20
+                }
+              ],
+              "title": "Accounts reached",
+              "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+              "id": "18084604400401011/insights/reach/lifetime"
+            },
+            {
+              "name": "views",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 86
+                }
+              ],
+              "title": "Views",
+              "description": "The number of times your post was played or displayed.",
+              "id": "18084604400401011/insights/views/lifetime"
+            }
+          ]
+        },
+        "cohort": "current"
+      },
+      {
+        "id": "17910933603655795",
+        "caption": "開放感のある空間✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg9w7WGDZG7/",
+        "timestamp": "2026-12-15T10:00:31+0000",
+        "posted_jst": "2026-12-15T19:00:31+09:00",
+        "hashtags": [
+          "#NaturalHome",
+          "#ティーダ建築工房",
+          "#佐賀工務店",
+          "#佐賀暮らし"
+        ],
+        "insights": {
+          "data": [
+            {
+              "name": "shares",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Shares",
+              "description": "The number of shares of your post.",
+              "id": "17910933603655795/insights/shares/lifetime"
+            },
+            {
+              "name": "comments",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Comments",
+              "description": "The number of comments on your post.",
+              "id": "17910933603655795/insights/comments/lifetime"
+            },
+            {
+              "name": "likes",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Likes",
+              "description": "The number of likes on your post.",
+              "id": "17910933603655795/insights/likes/lifetime"
+            },
+            {
+              "name": "saved",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Saved",
+              "description": "The number of saves of your post.",
+              "id": "17910933603655795/insights/saved/lifetime"
+            },
+            {
+              "name": "total_interactions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Post interactions",
+              "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+              "id": "17910933603655795/insights/total_interactions/lifetime"
+            },
+            {
+              "name": "reach",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 35
+                }
+              ],
+              "title": "Accounts reached",
+              "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+              "id": "17910933603655795/insights/reach/lifetime"
+            },
+            {
+              "name": "views",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 102
+                }
+              ],
+              "title": "Views",
+              "description": "The number of times your post was played or displayed.",
+              "id": "17910933603655795/insights/views/lifetime"
+            }
+          ]
+        },
+        "cohort": "current"
+      },
+      {
+        "id": "18116879651259790",
+        "caption": "安らぐ寝室✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 2,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgzdtJjDYDD/",
+        "timestamp": "2026-12-11T10:00:09+0000",
+        "posted_jst": "2026-12-11T19:00:09+09:00",
+        "hashtags": [
+          "#NaturalHome",
+          "#ティーダ建築工房",
+          "#佐賀工務店",
+          "#佐賀暮らし"
+        ],
+        "insights": {
+          "data": [
+            {
+              "name": "shares",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Shares",
+              "description": "The number of shares of your post.",
+              "id": "18116879651259790/insights/shares/lifetime"
+            },
+            {
+              "name": "comments",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Comments",
+              "description": "The number of comments on your post.",
+              "id": "18116879651259790/insights/comments/lifetime"
+            },
+            {
+              "name": "likes",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 2
+                }
+              ],
+              "title": "Likes",
+              "description": "The number of likes on your post.",
+              "id": "18116879651259790/insights/likes/lifetime"
+            },
+            {
+              "name": "saved",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Saved",
+              "description": "The number of saves of your post.",
+              "id": "18116879651259790/insights/saved/lifetime"
+            },
+            {
+              "name": "total_interactions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 3
+                }
+              ],
+              "title": "Post interactions",
+              "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+              "id": "18116879651259790/insights/total_interactions/lifetime"
+            },
+            {
+              "name": "reach",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 39
+                }
+              ],
+              "title": "Accounts reached",
+              "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+              "id": "18116879651259790/insights/reach/lifetime"
+            },
+            {
+              "name": "views",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 137
+                }
+              ],
+              "title": "Views",
+              "description": "The number of times your post was played or displayed.",
+              "id": "18116879651259790/insights/views/lifetime"
+            }
+          ]
+        },
+        "cohort": "previous"
+      },
+      {
+        "id": "18256135621311285",
+        "caption": "洗面スペース✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgrvVBggPjh/",
+        "timestamp": "2026-12-08T10:00:13+0000",
+        "posted_jst": "2026-12-08T19:00:13+09:00",
+        "hashtags": [
+          "#NaturalHome",
+          "#ティーダ建築工房",
+          "#佐賀工務店",
+          "#佐賀暮らし"
+        ],
+        "insights": {
+          "data": [
+            {
+              "name": "shares",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Shares",
+              "description": "The number of shares of your post.",
+              "id": "18256135621311285/insights/shares/lifetime"
+            },
+            {
+              "name": "comments",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Comments",
+              "description": "The number of comments on your post.",
+              "id": "18256135621311285/insights/comments/lifetime"
+            },
+            {
+              "name": "likes",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Likes",
+              "description": "The number of likes on your post.",
+              "id": "18256135621311285/insights/likes/lifetime"
+            },
+            {
+              "name": "saved",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Saved",
+              "description": "The number of saves of your post.",
+              "id": "18256135621311285/insights/saved/lifetime"
+            },
+            {
+              "name": "total_interactions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Post interactions",
+              "description": "The number of likes, saves, comments and shares on your post minus the number of unlikes, unsaves and deleted comments.",
+              "id": "18256135621311285/insights/total_interactions/lifetime"
+            },
+            {
+              "name": "reach",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 37
+                }
+              ],
+              "title": "Accounts reached",
+              "description": "The number of unique accounts that have seen this carousel container, at least once. Reach is different from impressions, which may include multiple views of your carousel container by the same accounts. This metric is estimated.",
+              "id": "18256135621311285/insights/reach/lifetime"
+            },
+            {
+              "name": "views",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 100
+                }
+              ],
+              "title": "Views",
+              "description": "The number of times your post was played or displayed.",
+              "id": "18256135621311285/insights/views/lifetime"
+            }
+          ]
+        },
+        "cohort": "previous"
+      },
+      {
+        "id": "17958961581335143",
+        "caption": "──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgmsqdjCrm9/",
+        "timestamp": "2026-12-06T11:00:52+0000",
+        "posted_jst": "2026-12-06T20:00:52+09:00",
+        "hashtags": [
+          "#NaturalHome",
+          "#ティーダ建築工房",
+          "#佐賀工務店",
+          "#佐賀暮らし"
+        ],
+        "insights": {
+          "data": [
+            {
+              "name": "shares",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Shares",
+              "description": "The number of shares of your reel.",
+              "id": "17958961581335143/insights/shares/lifetime"
+            },
+            {
+              "name": "comments",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Comments",
+              "description": "The number of comments on your reel.",
+              "id": "17958961581335143/insights/comments/lifetime"
+            },
+            {
+              "name": "likes",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Likes",
+              "description": "The number of likes on your reel.",
+              "id": "17958961581335143/insights/likes/lifetime"
+            },
+            {
+              "name": "saved",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "Saved",
+              "description": "The number of saves of your reel.",
+              "id": "17958961581335143/insights/saved/lifetime"
+            },
+            {
+              "name": "total_interactions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "Reels interactions",
+              "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+              "id": "17958961581335143/insights/total_interactions/lifetime"
+            },
+            {
+              "name": "reach",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 48
+                }
+              ],
+              "title": "Accounts reached",
+              "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+              "id": "17958961581335143/insights/reach/lifetime"
+            },
+            {
+              "name": "views",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 64
+                }
+              ],
+              "title": "Views",
+              "description": "The number of times your reels was played or displayed.",
+              "id": "17958961581335143/insights/views/lifetime"
+            }
+          ]
+        },
+        "cohort": "previous"
+      }
+    ],
+    "latest_20_posts": [
+      {
+        "id": "18084604400401011",
+        "caption": "ワークスペース🌿\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhFfSDHiDyX/",
+        "timestamp": "2026-12-18T10:00:15+0000"
+      },
+      {
+        "id": "17910933603655795",
+        "caption": "開放感のある空間✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg9w7WGDZG7/",
+        "timestamp": "2026-12-15T10:00:31+0000"
+      },
+      {
+        "id": "18116879651259790",
+        "caption": "安らぐ寝室✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 2,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgzdtJjDYDD/",
+        "timestamp": "2026-12-11T10:00:09+0000"
+      },
+      {
+        "id": "18256135621311285",
+        "caption": "洗面スペース✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgrvVBggPjh/",
+        "timestamp": "2026-12-08T10:00:13+0000"
+      },
+      {
+        "id": "17958961581335143",
+        "caption": "──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgmsqdjCrm9/",
+        "timestamp": "2026-12-06T11:00:52+0000"
+      },
+      {
+        "id": "18120617873098658",
+        "caption": "収納アイデア🌿\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 1,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DghcJJOjWvt/",
+        "timestamp": "2026-12-04T10:00:10+0000"
+      },
+      {
+        "id": "18149045851595332",
+        "caption": "リビング空間🌿\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店\n💡 新築・リフォーム・リノベーション対応\n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 5,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgZtx2pETMl/",
+        "timestamp": "2026-12-01T10:00:21+0000"
+      },
+      {
+        "id": "18104394473531596",
+        "caption": "ちょうどいい水回り🫧\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 3,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgHsM7liNyq/",
+        "timestamp": "2026-11-24T10:00:14+0000"
+      },
+      {
+        "id": "18020781518976101",
+        "caption": "味わい深さを愉しむ\nヴィンテージスタイルのおうち\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 2,
+        "comments_count": 0,
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgCplmBmdqT/",
+        "timestamp": "2026-11-22T11:01:30+0000"
+      },
+      {
+        "id": "18192321370411352",
+        "caption": "会話はずむ家族空間✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 4,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Df9ZBOVDypx/",
+        "timestamp": "2026-11-20T10:00:12+0000"
+      },
+      {
+        "id": "18033143318918840",
+        "caption": "旦那さんの手を引っ張ってでも行く価値あり!!\n\n新しい家づくりの新商品、4プランを初お披露目します。\nClassic／Étage／Country／Retreat\n外観も間取りも、見比べてご覧いただけます。\n\n「リフォームか、建て替えか」無料相談会も同時開催。\n土地・資金のことなど、家づくりの相談もOKです。\n\n■日時\n11月28日（土）・29日（日）9:00〜17:00\n入場自由・参加無料\n\n■会場\n市村清記念メディカルコミュニティセンター内 シアタールーム\n（佐賀県三養基郡みやき町大字白壁1074-3）\n駐車場あり（無料・100台）\n\n■ご予約・お問い合わせ\n0800-888-2955\nお申込みはプロフィールのリンクからどうぞ\n\n#ティーダ建築工房 #新築 #注文住宅 #おひろめ会 #家づくり マイホーム計画 平屋 佐賀 みやき町 久留米 鳥栖 リフォーム 建て替え 無料相談会 佐賀の工務店",
+        "like_count": 4,
+        "comments_count": 0,
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Df9Ct-WJx7W/",
+        "timestamp": "2026-11-20T06:48:27+0000"
+      },
+      {
+        "id": "18518443810097209",
+        "caption": "光がさしこむ窓辺✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 3,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Df1qn-3lMWq/",
+        "timestamp": "2026-11-17T10:00:07+0000"
+      },
+      {
+        "id": "18634647112065132",
+        "caption": "飾る収納🌿\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 5,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DfrXh70guXp/",
+        "timestamp": "2026-11-13T10:00:52+0000"
+      },
+      {
+        "id": "18091286666312864",
+        "caption": "夕景のテラス✨\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 4,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DfjpEJgAfc4/",
+        "timestamp": "2026-11-10T10:00:10+0000"
+      },
+      {
+        "id": "18056037011591104",
+        "caption": "グレージュモダンの住まい\n──────────────────\n🏠 Natural Home（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#NaturalHome #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 4,
+        "comments_count": 0,
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DfemcI9DD_s/",
+        "timestamp": "2026-11-08T11:01:20+0000"
+      },
+      {
+        "id": "18170925070484846",
+        "caption": "リゾートな暮らし🏝\n──────────────────\n🏠 美ゅら家uluサンゴの塗り壁の家（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#美ゅら家uluサンゴの塗り壁 #ティーダ建築工房 #佐賀工務店\n#佐賀暮らし",
+        "like_count": 7,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DfZV4lWjVrp/",
+        "timestamp": "2026-11-06T10:00:09+0000"
+      },
+      {
+        "id": "17874786813602283",
+        "caption": "「何から相談したらいいか分からない」という方へ。\nティーダ建築工房は、トスプロの「第8回 くらしサポート展」に参加します。\n住宅機器を見て・触れて体験したり、リフォームで気になっていることを話したり。新築を考え始めた方には、企画住宅という選択肢や土地探しについてもご相談いただけます。\n【トスプロ 第8回 くらしサポート展】\n11月7日（土）・8日（日）10:00〜16:00\n株式会社トスプロ 特設会場\n鳥栖市儀徳町2927-1／駐車場あり\nみやき町、鳥栖市で非公開の分譲地の情報もありますのでお気軽にお問い合わせください。\n住まいの相談は、DMに「住まい」とひとことお送りください。\n※映像は企画住宅の紹介資料に掲載された参考写真です。会場、展示機器、分譲地の現地写真やティーダの施工事例ではありません。\n#ティーダ建築工房 #くらしサポート展 #トスプロ #鳥栖市 #みやき町 #企画住宅 #新築 #リフォーム相談 #土地探し #佐賀の工務店",
+        "like_count": 2,
+        "comments_count": 0,
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DfXJkQeAcZ5/",
+        "timestamp": "2026-11-05T13:34:25+0000"
+      },
+      {
+        "id": "18098109554445444",
+        "caption": "洗練の外観✨\n──────────────────\n🏠 美ゅら家uluサンゴの塗り壁の家（ティーダ建築工房）\n🌿 サンゴのぬりかべが得意な佐賀の工務店 \n💡 新築・リフォーム・リノベーション対応 \n📚 補助金・資金計画のご相談無料\n📩 お家づくりのご相談はDMorプロフィールリンクから♪\n@tiida_saga\n──────────────────\n#美ゅら家 uluサンゴの塗り壁#ティーダ建築工房 #佐賀工務店\n#佐賀暮らし #外観",
+        "like_count": 7,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DfRngFJFKmv/",
+        "timestamp": "2026-11-03T10:00:10+0000"
+      },
+      {
+        "id": "18109962497167691",
+        "caption": "玄関ドアの「開けづらい」。\n相談するとき、どんなことを伝えればいいか迷いませんか？\nまずは、次の4つを見てみましょう。\n① 玄関ドア全体と周囲の様子\n② 枠や鍵まわりの気になる場所\n③ 床との段差や足元\n④ 扉を開けた先の通り道\n「朝だけ重く感じる」「雨の日に気になる」「荷物が多いと通りにくい」など、困る場面を一言メモしておくと、相談のきっかけになります。無理に動かす必要はありません。\n写真を撮れる場合は参考になりますが、写真やメモがなくても大丈夫。工事の可否や方法は、建物の状態を確認してからご案内します。\nあとで家族と確認できるよう、保存して見返してください。\nティーダ建築工房は、トスプロの「くらしサポート展」に参加します。住まいの気になることもご相談いただけます。\n11月7日（土）・8日（日）10:00〜16:00\n株式会社トスプロ 特設会場\n鳥栖市儀徳町2927-1／駐車場あり\n※画像は説明用の生成画像で、ティーダの施工事例や会場の写真ではありません。\n#ティーダ建築工房 #玄関ドア #玄関リフォーム #住まいの相談 #佐賀リフォーム #鳥栖市 #みやき町 #家づくり #くらしサポート展 #トスプロ",
+        "like_count": 3,
+        "comments_count": 0,
+        "media_type": "CAROUSEL_ALBUM",
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DfO_KzhFXJX/",
+        "timestamp": "2026-11-02T09:33:36+0000"
+      },
+      {
+        "id": "17942804379365874",
+        "caption": "ティーダ建築工房も、トスプロの「第8回 くらしサポート展」に参加します！\n住宅機器を見て・触れて体験でき、暮らしの相談もできる2日間です。\n新築を考え始めたばかりの方も、\nどんな暮らしがしたいか、気軽にお話ししませんか？\n企画住宅という家づくりの選択肢や、\n土地探しについてもご相談いただけます。\n【トスプロ 第8回 くらしサポート展】\n11月7日（土）・8日（日）10:00〜16:00\n株式会社トスプロ 特設会場\n鳥栖市儀徳町2927-1／駐車場あり\nみやき町、鳥栖市で非公開の分譲地の情報もありますのでお気軽にお問い合わせください。\nまずはDMに「住まい」とひとことお送りください。\n※映像内の写真は企画住宅の紹介資料に掲載された参考写真です。イベント会場や分譲地の現地写真ではありません。\n#ティーダ建築工房 #くらしサポート展 #トスプロ #企画住宅 #新築 #みやき町 #鳥栖市 #土地探し",
+        "like_count": 0,
+        "comments_count": 0,
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DfCeQraEqea/",
+        "timestamp": "2026-10-28T12:51:37+0000"
+      }
+    ]
+  },
+  "raw_profile_response": {
+    "success": true,
+    "result": {
+      "id": "27099612083008862",
+      "name": "🪸サンゴのぬり壁の家｜美ゅら家ulu 🏠",
+      "biography": "新築・リフォーム・リノベーションまで対応🔩\n佐賀のおうちを支えるパートナーです🔧\n📍佐賀市・みやき町・鳥栖市・基山町・神埼市・吉野ヶ里町 他\n👍 住まいづくりに役立つ情報発信中📣",
+      "followers_count": 579,
+      "follows_count": 1644,
+      "media_count": 334,
+      "profile_picture_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/841464494_18115455899104221_5556805580587785731_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GK66JzLdc89B6VtAAAPe1-w7vR1NbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ohKN_h6yNcAQ7kNvwExNeKR&_nc_oc=Adom99uBQuJVtj3miLSAOGd4l8XZkj6lVforSJyNHWCQf-kneQOlRWqKhLsjonGoAFk&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=n2Km0VaY7hzAKHK495XLRA&_nc_tpa=Q5bMBQKjtjrsB9sYE4WQ0SRQ5V2JX5nGMq3hp9I5eWOiE_vetzJaCHGsnR7QKo_fPnBDMWr26hucc48k7A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX-dvjyLqomq3B1pj1gQSTqwpl3m34qOYHVAAdbeiAkSQ&oe=6B2BF0CB",
+      "username": "tiida_saga",
+      "content_publishing_limit": {
+        "data": [
+          {
+            "config": {
+              "quota_total": 50,
+              "quota_duration": 86400
+            },
+            "quota_usage": 0
+          }
+        ]
+      }
+    }
+  }
+}
