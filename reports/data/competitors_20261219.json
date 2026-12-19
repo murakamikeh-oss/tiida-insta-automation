@@ -1,0 +1,660 @@
+{
+  "metadata": {
+    "retrieved_date": "2026-12-19",
+    "period_start_jst": "2026-12-12T00:00:00+09:00",
+    "period_end_exclusive_jst": "2026-12-19T00:00:00+09:00",
+    "source": "依頼本文に提供された9競合の調査結果のみ。追加ウェブ調査なし。",
+    "missing_value": null,
+    "missing_display": "NA",
+    "date_policy": "競合11件は一次ページの日付表示のみでtimezone不明。全件を表示日ベース参考標本に分離し、厳密JST週集計には使用しない。12/12と12/18表示は週境界注意フラグを付す。",
+    "coverage_policy": "確認件数は取得できた投稿数。週総投稿数は全競合null。確認0件は投稿なしを意味しない。",
+    "visual_policy": "画像・映像・各スライドは未実見。構造分析はキャプションに限定。",
+    "private_metric_policy": "競合のsaved/reach/sharesは非公開NA。公開viewsも取得できずNA。"
+  },
+  "accounts": [
+    {
+      "account": "@kicocochi_kobo",
+      "followers": 3033,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 2,
+      "weekly_total_posts": null,
+      "profile_url": "https://www.instagram.com/kicocochi_kobo/",
+      "posts": [
+        {
+          "source_url": "https://www.instagram.com/p/Dg9RKttBjxx/",
+          "date_display": "2026-12-14",
+          "timestamp_jst": null,
+          "format": "photo",
+          "likes": 28,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption": "山と、人と、暮らしをつなぐ。\n\n八女の山で育った木を使い、\n里山の風景の中につくられた８戸の長屋。\n\n住まいの前には、小さな菜園。\n土に触れ、季節の野菜を育て、\n自然の変化を身近に感じる暮らし。\n\n地域の木を使うことも、\n身近な自然とともに暮らすことも、\nこの土地の豊かさを次の世代へつなぐこと。\n\n建築を通して、\nそんな暮らしを育んでいきたいと思っています🌿\n\n設計｜アトリエ・ワン\n施工｜木ここち建築工房（旧・友建設）\n\n【八女市上陽町】里山ながや・星野川\n\n@kicocochi_kobo | 八女市星野村の工務店\nInstagram・YouTube・Facebookも更新中",
+          "hashtags": [
+            "#木ここち建築工房",
+            "#八女市星野村の工務店",
+            "#里山ながや",
+            "#里山暮らし"
+          ]
+        },
+        {
+          "source_url": "https://www.instagram.com/reel/Dg9S3UehsEk/",
+          "date_display": "2026-12-14",
+          "timestamp_jst": null,
+          "format": "reel",
+          "likes": 47,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption": "【開催報告】ほっこり冬まつり2026🍠\n\n先日開催した「ほっこり冬まつり」にお越しくださった皆さま\n本当にありがとうございました！\n\n星野村の澄んだ空気の中、薪ストーブのおでんや竹飯、\n焼き芋を囲み、家づくりの端材を使ったツリーづくりや\n自然素材のリースづくりなど、\n木や自然と触れ合う温かい時間となりました🪵🌿\n\n普段の家づくりでも大切にしている\n「自然の温もり」や「家族が笑顔で集まる空間」をこのお祭りを通して皆さまと共有できてとても嬉しく思います😊\n\nこれからも星野村から、暮らしがもっと楽しくなるイベントや家づくりをお届けしていきます♪\n次回の開催もぜひお楽しみに！\n\n@kicocochi_kobo | 八女市星野村の工務店\nInstagram・YouTube・Facebookも更新中",
+          "hashtags": [
+            "#木ここち建築工房",
+            "#八女市星野村の工務店",
+            "#冬まつり",
+            "#星野村"
+          ]
+        }
+      ],
+      "content_structure": {
+        "hook": "山・人・暮らしをつなぐ／開催報告",
+        "value": "地域材、菜園、自然の中の体験",
+        "evidence": "8戸の長屋、設計施工クレジット、催し内容の具体記述",
+        "cta": "写真は明示なし。リールは次回を楽しみにという継続CTA",
+        "basis": "キャプションのみ"
+      },
+      "out_of_period_references": [
+        {
+          "date_display": "2026-12-08",
+          "url": "https://www.instagram.com/p/DguFhK9Gpzl/"
+        }
+      ],
+      "limitations": [
+        "週総数・media_count未確定",
+        "日付のみでtimezone・時刻不明",
+        "画像・映像未実見",
+        "views非表示、保存等非公開"
+      ],
+      "hashtag_frequency": [
+        {
+          "hashtag": "#木ここち建築工房",
+          "count": 2,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#八女市星野村の工務店",
+          "count": 2,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#里山ながや",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#里山暮らし",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#冬まつり",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#星野村",
+          "count": 1,
+          "denominator_posts": 2
+        }
+      ]
+    },
+    {
+      "account": "@placehome",
+      "followers": 3452,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 3,
+      "weekly_total_posts": null,
+      "profile_url": "https://www.instagram.com/placehome/",
+      "caption_boilerplate": "※外観写真は一部画像加工を行なっております。\n佐賀・福岡でこだわりの家づくりはプレースホームへお任せください。\n他の投稿はこちらから ▶︎ @placehome\n【プレースホームの特徴】☑ 高気密・高断熱・高性能な家づくり ☑ 20年間の定期訪問を続けています ☑ インテリアコーディネーターのいる住宅会社 ☑ 無添加しっくいの内壁を標準採用 ☑ お家づくり体感・体験施設『体験館PLUS 』\n🪑今後のイベントスケジュール(予定) 12.1-1.31 体験館PLUSご来場キャンペーン 1.24 佐賀大学コラボ 木育イベント ことことの森 ※予定は変更になる可能性があります\n福岡・佐賀 自然素材の家づくり ᴘʟᴀᴄᴇʜᴏᴍᴇ プレースホーム 新築注文住宅 リフォーム リノベ OPEN 9:00〜18:00 CLOSED 水曜/第2.3火曜",
+      "posts": [
+        {
+          "source_url": "https://www.instagram.com/placehome/p/Dg1_DyOEjnS/",
+          "date_display": "2026-12-12",
+          "timestamp_jst": null,
+          "format": "photo/carousel（ページPhoto、複数画像説明。全スライド未実見）",
+          "likes": 17,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": true,
+          "caption_opening": "回遊型動線が家族の時間を滑らかにモダンテイストの【平屋】\n・隠す収納で、いつでも美しい玄関\n・毎日使う場所こそ、好きなデザインの洗面へ\n・無機質な美しさに、木目調の温もりを。\n・自分だけの時間を、心地よく。\n・暮らしに合わせて、居場所も収納も。",
+          "caption_assembly": "caption_opening + 改行 + account.caption_boilerplate",
+          "hashtags": [
+            "#佐賀注文住宅",
+            "#佐賀家づくり",
+            "#カウンター",
+            "#半造作洗面台",
+            "#木目天井"
+          ],
+          "caption": "回遊型動線が家族の時間を滑らかにモダンテイストの【平屋】\n・隠す収納で、いつでも美しい玄関\n・毎日使う場所こそ、好きなデザインの洗面へ\n・無機質な美しさに、木目調の温もりを。\n・自分だけの時間を、心地よく。\n・暮らしに合わせて、居場所も収納も。\n※外観写真は一部画像加工を行なっております。\n佐賀・福岡でこだわりの家づくりはプレースホームへお任せください。\n他の投稿はこちらから ▶︎ @placehome\n【プレースホームの特徴】☑ 高気密・高断熱・高性能な家づくり ☑ 20年間の定期訪問を続けています ☑ インテリアコーディネーターのいる住宅会社 ☑ 無添加しっくいの内壁を標準採用 ☑ お家づくり体感・体験施設『体験館PLUS 』\n🪑今後のイベントスケジュール(予定) 12.1-1.31 体験館PLUSご来場キャンペーン 1.24 佐賀大学コラボ 木育イベント ことことの森 ※予定は変更になる可能性があります\n福岡・佐賀 自然素材の家づくり ᴘʟᴀᴄᴇʜᴏᴍᴇ プレースホーム 新築注文住宅 リフォーム リノベ OPEN 9:00〜18:00 CLOSED 水曜/第2.3火曜"
+        },
+        {
+          "source_url": "https://www.instagram.com/placehome/p/Dg9m-PkkpW0/",
+          "date_display": "2026-12-15",
+          "timestamp_jst": null,
+          "format": "photo",
+          "likes": 14,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption_opening": "あえて四角くにしない、八角形の書斎。\n・Rの壁の奥には集中できる書斎室になっております！\n・漆喰はあえて白色にせず青みがかった色漆喰を採用好きな家具と合わせイギリスアンティーク家具の似合う空間になりました！",
+          "caption_assembly": "caption_opening + 改行 + account.caption_boilerplate",
+          "hashtags": [
+            "#佐賀注文住宅",
+            "#佐賀家づくり",
+            "#r壁",
+            "#書斎",
+            "#八角形"
+          ],
+          "caption": "あえて四角くにしない、八角形の書斎。\n・Rの壁の奥には集中できる書斎室になっております！\n・漆喰はあえて白色にせず青みがかった色漆喰を採用好きな家具と合わせイギリスアンティーク家具の似合う空間になりました！\n※外観写真は一部画像加工を行なっております。\n佐賀・福岡でこだわりの家づくりはプレースホームへお任せください。\n他の投稿はこちらから ▶︎ @placehome\n【プレースホームの特徴】☑ 高気密・高断熱・高性能な家づくり ☑ 20年間の定期訪問を続けています ☑ インテリアコーディネーターのいる住宅会社 ☑ 無添加しっくいの内壁を標準採用 ☑ お家づくり体感・体験施設『体験館PLUS 』\n🪑今後のイベントスケジュール(予定) 12.1-1.31 体験館PLUSご来場キャンペーン 1.24 佐賀大学コラボ 木育イベント ことことの森 ※予定は変更になる可能性があります\n福岡・佐賀 自然素材の家づくり ᴘʟᴀᴄᴇʜᴏᴍᴇ プレースホーム 新築注文住宅 リフォーム リノベ OPEN 9:00〜18:00 CLOSED 水曜/第2.3火曜"
+        },
+        {
+          "source_url": "https://www.instagram.com/placehome/p/DhFb5Nlkqvq/",
+          "date_display": "2026-12-18",
+          "timestamp_jst": null,
+          "format": "photo",
+          "likes": 8,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": true,
+          "caption_opening": "イギリスアンティーク家具の似合う八角形の塔のある【平屋】",
+          "caption_assembly": "caption_opening + 改行 + account.caption_boilerplate",
+          "hashtags": [
+            "#佐賀注文住宅",
+            "#佐賀家づくり",
+            "#イギリスアンティーク",
+            "#平屋",
+            "#八角形"
+          ],
+          "caption": "イギリスアンティーク家具の似合う八角形の塔のある【平屋】\n※外観写真は一部画像加工を行なっております。\n佐賀・福岡でこだわりの家づくりはプレースホームへお任せください。\n他の投稿はこちらから ▶︎ @placehome\n【プレースホームの特徴】☑ 高気密・高断熱・高性能な家づくり ☑ 20年間の定期訪問を続けています ☑ インテリアコーディネーターのいる住宅会社 ☑ 無添加しっくいの内壁を標準採用 ☑ お家づくり体感・体験施設『体験館PLUS 』\n🪑今後のイベントスケジュール(予定) 12.1-1.31 体験館PLUSご来場キャンペーン 1.24 佐賀大学コラボ 木育イベント ことことの森 ※予定は変更になる可能性があります\n福岡・佐賀 自然素材の家づくり ᴘʟᴀᴄᴇʜᴏᴍᴇ プレースホーム 新築注文住宅 リフォーム リノベ OPEN 9:00〜18:00 CLOSED 水曜/第2.3火曜"
+        }
+      ],
+      "content_structure": {
+        "hook": "回遊動線の平屋／あえて八角形の書斎／八角形の塔",
+        "value": "収納、個人の居場所、家具との調和",
+        "evidence": "R壁、色漆喰、建築形状、会社特徴の記述。性能等は競合の主張を記録したもの",
+        "cta": "相談・プロフィール・イベント案内が複数",
+        "basis": "キャプションのみ"
+      },
+      "limitations": [
+        "週総数・media_count未確定",
+        "日付のみ。12/12・12/18は週境界注意",
+        "画像・全スライド未実見",
+        "検索スニペットの総投稿数1.8K+は確定値から除外"
+      ],
+      "hashtag_frequency": [
+        {
+          "hashtag": "#佐賀注文住宅",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#佐賀家づくり",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#八角形",
+          "count": 2,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#カウンター",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#半造作洗面台",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#木目天井",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#r壁",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#書斎",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#イギリスアンティーク",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#平屋",
+          "count": 1,
+          "denominator_posts": 3
+        }
+      ]
+    },
+    {
+      "account": "@eda_kensetsu",
+      "followers": 1441,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 0,
+      "weekly_total_posts": null,
+      "posts": [],
+      "profile_url": "https://www.instagram.com/eda_kensetsu/",
+      "profile_verified_copy": "鳥栖市の工務店｜創業60年／常駐の大工が建てる、自然素材の木の家／まずは気軽に、見に来てください／ワークショップ・見学会 @木と光の家／その先のご相談もDMからどうぞ",
+      "content_structure": null,
+      "out_of_period_references": [
+        {
+          "date_display": "2026-12-11",
+          "url": "https://www.instagram.com/eda_kensetsu/reel/DgzQOg6ygNk/"
+        },
+        {
+          "date_display": "2026-12-08",
+          "url": "https://www.instagram.com/eda_kensetsu/reel/Dgt1GDJyo_v/"
+        },
+        {
+          "date_display": "2026-12-04",
+          "url": "https://www.instagram.com/eda_kensetsu/reel/Dgha66LSY6z/"
+        }
+      ],
+      "limitations": [
+        "ブラウザはログイン画面へ転送。動的一覧の全件確認不可",
+        "対象週確認0件。投稿なしとは判定しない",
+        "対象週の反応・本文・タグ・形式・時刻はNA"
+      ],
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@irodori8223",
+      "followers": 774,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 2,
+      "weekly_total_posts": null,
+      "profile_url": "https://www.instagram.com/irodori8223/",
+      "posts": [
+        {
+          "source_url": "https://www.instagram.com/p/Dg16_R3kr3D/",
+          "date_display": "2026-12-12",
+          "timestamp_jst": null,
+          "format": "Photo（ページ記述）",
+          "likes": 31,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": true,
+          "caption": "久留米市の平屋新築工事現場\n浦田庭園設計事務所さんによるお庭の工事も完了しました。\n今回 施主様のご要望は建物の外観イメージから自然樹形のお庭\n限られたスペースでもさすが浦田庭園設計事務所さん 感じのいいお庭に仕上げていただきました\n又今回 当社の設計兼大工の若手職人も1部作業を一緒に作業させていただきましたけど いい勉強になったと思います‼️",
+          "hashtags": [
+            "#雑木の庭",
+            "#庭のある暮らし",
+            "#平屋の暮らし",
+            "#外構デザイン"
+          ]
+        },
+        {
+          "source_url": "https://www.instagram.com/p/Dg9qiiDElbx/",
+          "date_display": "2026-12-15",
+          "timestamp_jst": null,
+          "format": "Photo（ページ記述）",
+          "likes": 31,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption": "室岡の家\n焼杉の黒とスイス漆喰の白が映える外観\n自然素材を使用しながらも 耐久性に優れ\n数十年の時を経ても 何より流行に左右されず\n古さを感じさせないデザイン",
+          "hashtags": [
+            "#八女市注文住宅",
+            "#焼杉",
+            "#漆喰外壁",
+            "#自然素材の家"
+          ]
+        }
+      ],
+      "content_structure": {
+        "hook": "庭完成／焼杉の黒とスイス漆喰の白",
+        "value": "限られた空間の庭／長く好める意匠という訴求",
+        "evidence": "協力先名・施主要望・職人参加／採用素材名。耐久性等は競合の主張で独立検証なし",
+        "cta": "両投稿とも明示なし",
+        "basis": "キャプションのみ"
+      },
+      "limitations": [
+        "週総数未確定。12/12は境界注意",
+        "時刻・timezone不明",
+        "写真未実見",
+        "検索スニペットの1590 postsは不採用"
+      ],
+      "hashtag_frequency": [
+        {
+          "hashtag": "#雑木の庭",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#庭のある暮らし",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#平屋の暮らし",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#外構デザイン",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#八女市注文住宅",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#焼杉",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#漆喰外壁",
+          "count": 1,
+          "denominator_posts": 2
+        },
+        {
+          "hashtag": "#自然素材の家",
+          "count": 1,
+          "denominator_posts": 2
+        }
+      ]
+    },
+    {
+      "account": "@torikaihome",
+      "followers": 2358,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 3,
+      "weekly_total_posts": null,
+      "profile_url": "https://www.instagram.com/torikaihome/",
+      "posts": [
+        {
+          "source_url": "https://www.instagram.com/p/Dg6cFPwEV75/",
+          "date_display": "2026-12-13",
+          "timestamp_jst": null,
+          "format": "photo",
+          "likes": 10,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption": "慌ただしい平日の朝も、お出かけ前の服を選ぶ時間も。ゆとりをもって立てる場所があると、支度の時間が少し穏やかになります。両側にハンガーパイプと棚を設け、ふたりで入ってもすれ違いやすい幅をとったウォークインクローゼットです。どこに何があるかひと目でわかり、季節の衣類もすっきりと収まります。基山モデルハウス随時見学受付中。家づくり相談会など他イベントも開催中。詳細はプロフィールリンクまたはHPイベントページから。",
+          "hashtags": [
+            "#トリカイホーム",
+            "#基山モデルハウス",
+            "#佐賀注文住宅",
+            "#ウォークインクローゼット",
+            "#収納のある暮らし"
+          ]
+        },
+        {
+          "source_url": "https://www.instagram.com/p/Dg_lsKBEWMp/",
+          "date_display": "2026-12-15",
+          "timestamp_jst": null,
+          "format": "photo",
+          "likes": 14,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption": "買い物帰りで荷物が多い日も、外で使う道具をしまいたい日も。玄関のすぐ横に通り抜けられる収納があると、動きがとてもスムーズになります。靴や上着、アウトドア用品まで収まるシューズクロークを設け、正面のホールには小さな照明と地窓を添えました。毎日出入りする場所だからこそ、使いやすさと、帰ってきたときの落ち着きをどちらも整えています。基山モデルハウス随時見学受付中。家づくり相談会など他イベントも開催中。詳細はプロフィールリンクまたはHPイベントページから。",
+          "hashtags": [
+            "#トリカイホーム",
+            "#基山モデルハウス",
+            "#佐賀注文住宅",
+            "#シューズクローク",
+            "#玄関ホール"
+          ]
+        },
+        {
+          "source_url": "https://www.instagram.com/p/DhEvOpYEd27/",
+          "date_display": "2026-12-17",
+          "timestamp_jst": null,
+          "format": "photo",
+          "likes": 9,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption": "買い置きの食材を取り出すときも、できた料理を食卓へ運ぶときも。無理のない動線があると、毎日の台所仕事が少し軽やかになります。キッチンの奥に可動棚のパントリーを設け、背面収納には床と馴染む木目を合わせました。手元を照らす照明を添えて、立つたびに心地よく使えるキッチンに整えています。基山モデルハウス随時見学受付中。家づくり相談会など他イベントも開催中。詳細はプロフィールリンクまたはHPイベントページから。",
+          "hashtags": [
+            "#トリカイホーム",
+            "#基山モデルハウス",
+            "#佐賀注文住宅",
+            "#パントリーのある家",
+            "#家事動線"
+          ]
+        }
+      ],
+      "content_structure": {
+        "hook": "朝支度／荷物の多い帰宅／料理を運ぶ場面",
+        "value": "収納・動線の使いやすさ",
+        "evidence": "ハンガーパイプ、棚、シューズクローク、可動棚、木目、照明の具体記述",
+        "cta": "モデルハウス見学・相談会、プロフィール・HP",
+        "basis": "キャプションのみ"
+      },
+      "limitations": [
+        "週総数・media_count未確定",
+        "日付のみでtimezone不明",
+        "画像未実見",
+        "views・保存等NA"
+      ],
+      "hashtag_frequency": [
+        {
+          "hashtag": "#トリカイホーム",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#基山モデルハウス",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#佐賀注文住宅",
+          "count": 3,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#ウォークインクローゼット",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#収納のある暮らし",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#シューズクローク",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#玄関ホール",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#パントリーのある家",
+          "count": 1,
+          "denominator_posts": 3
+        },
+        {
+          "hashtag": "#家事動線",
+          "count": 1,
+          "denominator_posts": 3
+        }
+      ]
+    },
+    {
+      "account": "@inouehousing",
+      "followers": 1073,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 0,
+      "weekly_total_posts": null,
+      "posts": [],
+      "profile_url": "https://www.instagram.com/inouehousing/",
+      "content_structure": null,
+      "out_of_period_references": [
+        {
+          "date_display": "2026-12-08",
+          "url": "https://www.instagram.com/inouehousing/p/Dgr2L3RjpGn/"
+        },
+        {
+          "date_display": "2026-12-03",
+          "url": "https://www.instagram.com/inouehousing/p/DggsE47Afum/"
+        }
+      ],
+      "unconfirmed_candidate": {
+        "url": "https://www.instagram.com/reel/DdOFUSLiG2w/",
+        "note": "再生不能、日付・対象該当性未確認、集計除外"
+      },
+      "excluded_candidate": {
+        "url": "https://www.instagram.com/p/Db6nKdyDfg-/",
+        "note": "別アカウントmotomutto、2026-08-11、除外"
+      },
+      "limitations": [
+        "対象週確認0件、週総数NA",
+        "ブラウザはログイン画面へ転送",
+        "対象週反応・本文・タグ・形式・時刻はNA"
+      ],
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@rokka_staff",
+      "followers": 473,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 0,
+      "weekly_total_posts": null,
+      "posts": [],
+      "profile_url": "https://www.instagram.com/rokka_staff/",
+      "profile_verified_copy": "設計士さんとつくる 地元の木を使った高性能住宅🌱 最新情報はストーリーズで更新中！",
+      "content_structure": null,
+      "out_of_period_profile_dates": [
+        "2026-10-26",
+        "2026-09-04"
+      ],
+      "limitations": [
+        "対象週個別投稿未取得、週総数NA",
+        "ブラウザはログイン画面へ転送",
+        "対象週の内容・反応・タグ・時刻はNA"
+      ],
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@hooop.inc",
+      "followers": 1392,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 0,
+      "weekly_total_posts": null,
+      "posts": [],
+      "profile_url": "https://www.instagram.com/hooop.inc/",
+      "profile_verified_copy": "新築・リノベーション・店舗改装が得意‼︎／質問やご相談などDMにてお気軽にどうぞ",
+      "content_structure": null,
+      "latest_visible_profile_date": "2025-11-27",
+      "out_of_period_references": [
+        {
+          "date_display": "2024-11-30",
+          "url": "https://www.instagram.com/reel/DC_qd2MTkem/"
+        }
+      ],
+      "limitations": [
+        "抽出一覧が古く対象週を網羅確認できず、週総数NA",
+        "ブラウザはログイン画面へ転送",
+        "対象週の内容・反応・タグ・時刻はNA"
+      ],
+      "hashtag_frequency": []
+    },
+    {
+      "account": "@eternal_designlife",
+      "followers": 633,
+      "media_count": null,
+      "confirmed_display_date_posts_count": 1,
+      "weekly_total_posts": null,
+      "profile_url": "https://www.instagram.com/eternal_designlife/",
+      "posts": [
+        {
+          "source_url": "https://www.instagram.com/eternal_designlife/reel/Dg6dmawzBiv/",
+          "date_display": "2026-12-13",
+          "timestamp_jst": null,
+          "format": "Reel/Video",
+          "likes": 20,
+          "comments": 0,
+          "views": null,
+          "saved": null,
+          "reach": null,
+          "shares": null,
+          "strict_jst_inclusion": null,
+          "boundary_date_flag": false,
+          "caption": "まだ予約受付中ですので、ご希望の方はご連絡お待ちしております♪",
+          "hashtags": []
+        }
+      ],
+      "content_structure": {
+        "hook": "予約受付中の告知",
+        "value": null,
+        "evidence": null,
+        "cta": "希望者へ連絡を促す",
+        "basis": "キャプションのみ。映像は未実見"
+      },
+      "limitations": [
+        "週総数・media_count未確定",
+        "日付のみでtimezone不明",
+        "映像未実見",
+        "公式サイト本文取得失敗。Instagramプロフィール以外でブランド未確認"
+      ],
+      "hashtag_frequency": []
+    }
+  ]
+}
